@@ -23,16 +23,55 @@ def get_json(url, payload=None, timeout=10):
         with urlopen(req,timeout=timeout) as resp:return json.load(resp)
     except HTTPError as e:
         raise RuntimeError(f'HTTP {e.code}: '+e.read().decode('utf8',errors='replace')[:800]) from e
-def start_existing(api):
-    print('Сервер не отвечает. Можно запустить установленный llama-server и файл GGUF.')
-    if input('Запустить установленную модель? [д/N]: ').strip().lower() not in ('д','да','y','yes'):
-        raise RuntimeError('Сначала запустите модель руководителя в llama-server.')
-    exe=Path(input('Полный путь к llama-server.exe: ').strip().strip('"'))
-    model=Path(input('Полный путь к файлу модели GGUF: ').strip().strip('"'))
+SETTINGS=ROOT/'launch_settings.json'
+
+def load_settings():
+    try:return main.read(SETTINGS)
+    except (OSError, ValueError):return {}
+
+def discover_server(saved):
+    urls=[saved.get('api','')]+[f'http://127.0.0.1:{port}' for port in (8080,8000,8081,1234,8771)]
+    for url in dict.fromkeys(urls):
+        if not url:continue
+        try:
+            url=endpoint(url)
+            models=[m['id'] for m in get_json(url+'/v1/models',timeout=1.5).get('data',[]) if m.get('id')]
+            if not models:continue
+            if saved.get('api')==url and saved.get('model') in models:return url,saved['model']
+            qwen=[m for m in models if 'qwen' in m.lower()]
+            model=qwen[0] if len(qwen)==1 else models[0] if len(models)==1 else choose(models,'Выберите модель:')
+            return url,model
+        except (OSError,ValueError,RuntimeError,KeyError):continue
+    return None
+
+def file_prompt(title,pattern):
+    try:
+        import tkinter as tk
+        from tkinter.filedialog import askopenfilename
+        window=tk.Tk();window.withdraw();window.attributes('-topmost',True)
+        value=askopenfilename(title=title,filetypes=[(title,pattern)],parent=window)
+        window.destroy()
+        if value:return Path(value).resolve()
+    except Exception:pass
+    return Path(input(title+': ').strip().strip('"')).resolve()
+
+def start_existing(api,saved=None):
+    saved=saved or {}
+    exe=Path(saved.get('exe',''))
+    model=Path(saved.get('gguf',''))
+    if not (exe.is_file() and exe.name.lower()=='llama-server.exe' and model.is_file() and model.suffix.lower()=='.gguf'):
+        print('Сервер не отвечает. Выберите установленный llama-server и файл GGUF.')
+        if input('Запустить установленную модель? [д/N]: ').strip().lower() not in ('д','да','y','yes'):
+            raise RuntimeError('Сначала запустите модель руководителя в llama-server.')
+        exe=file_prompt('Выберите llama-server.exe','llama-server.exe')
+        model=file_prompt('Выберите файл модели GGUF','*.gguf')
+        ctx=input('Размер контекста [16384]: ').strip() or '16384'
+        layers=input('Число GPU-слоёв (Enter — настройки llama.cpp по умолчанию): ').strip()
+    else:
+        ctx=str(saved.get('ctx',16384));layers=str(saved.get('layers',''))
+        print('Запуск сохранённой конфигурации:',model.name)
     if not exe.is_file() or exe.name.lower()!='llama-server.exe':raise ValueError('Файл llama-server.exe не найден')
     if not model.is_file() or model.suffix.lower()!='.gguf':raise ValueError('Файл GGUF не найден')
-    ctx=input('Размер контекста [16384]: ').strip() or '16384'
-    layers=input('Число GPU-слоёв (Enter — настройки llama.cpp по умолчанию): ').strip()
     if not ctx.isdigit() or (layers and not layers.isdigit()):raise ValueError('Нужны целые числа')
     port=urlparse(api).port or 80
     command=[str(exe),'-m',str(model),'--host','127.0.0.1','--port',str(port),'-c',ctx]
@@ -49,7 +88,8 @@ def start_existing(api):
         if proc.poll() is not None:raise RuntimeError('llama-server завершился. Проверьте '+str(logpath))
         try:
             data=get_json(api+'/v1/models',timeout=2)
-            if data.get('data'):return
+            if data.get('data'):
+                return dict(api=api,exe=str(exe),gguf=str(model),ctx=ctx,layers=layers)
         except Exception:pass
         time.sleep(1)
     raise RuntimeError('Истекло время загрузки модели. Проверьте '+str(logpath))
@@ -144,12 +184,24 @@ def run():
         profile=args.profile or choose(profiles,'Выберите профиль результатов:')
         model=main.read(ROOT/'results'/profile/'profile.json')['model'];api=None
     else:
-        api=endpoint(args.api or input('Адрес работающего llama.cpp [http://127.0.0.1:8080]: ').strip() or 'http://127.0.0.1:8080')
-        try:model=resolve_model(api,args.model)
-        except Exception as exc:
-            if args.api:raise RuntimeError('Не удалось подключиться к llama.cpp: '+str(exc)) from exc
-            start_existing(api)
-            model=resolve_model(api,args.model)
+        saved=load_settings()
+        detected=None if args.api or args.model else discover_server(saved)
+        if detected:
+            api,model=detected
+            print('Автоматически обнаружена модель:',model,'по адресу',api,flush=True)
+        elif args.api:
+            api=endpoint(args.api);model=resolve_model(api,args.model)
+        else:
+            api=endpoint(saved.get('api') or 'http://127.0.0.1:8080')
+            if not saved.get('exe'):
+                user_api=input('Сервер не обнаружен. Укажите адрес, если он уже запущен [Enter — 8080]: ').strip()
+                if user_api:api=endpoint(user_api)
+            try:model=resolve_model(api,args.model)
+            except Exception:
+                saved=start_existing(api,saved)
+                model=resolve_model(api,args.model)
+        if not args.api:
+            main.write(SETTINGS,{**saved,'api':api,'model':model})
         profile=args.profile or profile_for(model)
     if not re.fullmatch(r'[A-Za-z0-9_.-]{1,100}',profile) or profile in ('.','..'):raise ValueError('Некорректный профиль')
     main.RESULT_ROOT=ROOT/'results'/profile;main.RESULT_ROOT.mkdir(parents=True,exist_ok=True)
@@ -175,5 +227,6 @@ def run():
 if __name__=='__main__':
     try:run()
     except Exception as exc:print('Ошибка:',exc, file=sys.stderr);sys.exit(1)
+
 
 
