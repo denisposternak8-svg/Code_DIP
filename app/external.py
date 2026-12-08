@@ -1,5 +1,5 @@
 """v21 external llama.cpp runner. All inference stays on the local computer."""
-import argparse, hashlib, json, os, re, sys, threading, time, webbrowser
+import argparse, hashlib, json, os, re, sys, threading, time, webbrowser, subprocess, atexit
 from pathlib import Path
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
@@ -23,6 +23,37 @@ def get_json(url, payload=None, timeout=10):
         with urlopen(req,timeout=timeout) as resp:return json.load(resp)
     except HTTPError as e:
         raise RuntimeError(f'HTTP {e.code}: '+e.read().decode('utf8',errors='replace')[:800]) from e
+def start_existing(api):
+    print('Сервер не отвечает. Можно запустить установленный llama-server и файл GGUF.')
+    if input('Запустить установленную модель? [д/N]: ').strip().lower() not in ('д','да','y','yes'):
+        raise RuntimeError('Сначала запустите модель руководителя в llama-server.')
+    exe=Path(input('Полный путь к llama-server.exe: ').strip().strip('"'))
+    model=Path(input('Полный путь к файлу модели GGUF: ').strip().strip('"'))
+    if not exe.is_file() or exe.name.lower()!='llama-server.exe':raise ValueError('Файл llama-server.exe не найден')
+    if not model.is_file() or model.suffix.lower()!='.gguf':raise ValueError('Файл GGUF не найден')
+    ctx=input('Размер контекста [16384]: ').strip() or '16384'
+    layers=input('Число GPU-слоёв (Enter — настройки llama.cpp по умолчанию): ').strip()
+    if not ctx.isdigit() or (layers and not layers.isdigit()):raise ValueError('Нужны целые числа')
+    port=urlparse(api).port or 80
+    command=[str(exe),'-m',str(model),'--host','127.0.0.1','--port',str(port),'-c',ctx]
+    if layers:command+=['-ngl',layers]
+    logpath=ROOT/'results'/'llama-server-local.log'
+    logpath.parent.mkdir(parents=True,exist_ok=True)
+    with logpath.open('a',encoding='utf8') as log:
+        proc=subprocess.Popen(command,cwd=exe.parent,stdout=log,stderr=subprocess.STDOUT,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+    def stop_owned():
+        if proc.poll() is None:proc.terminate()
+    atexit.register(stop_owned)
+    print('Ожидание загрузки модели. Журнал:',logpath,flush=True)
+    for _ in range(240):
+        if proc.poll() is not None:raise RuntimeError('llama-server завершился. Проверьте '+str(logpath))
+        try:
+            data=get_json(api+'/v1/models',timeout=2)
+            if data.get('data'):return
+        except Exception:pass
+        time.sleep(1)
+    raise RuntimeError('Истекло время загрузки модели. Проверьте '+str(logpath))
+
 def profile_for(model):
     slug=re.sub(r'[^a-zA-Z0-9._-]+','_',Path(model.replace('\\','/')).name)[:60].strip('._') or 'model'
     return slug+'_'+hashlib.sha256(model.encode()).hexdigest()[:10]
@@ -115,7 +146,10 @@ def run():
     else:
         api=endpoint(args.api or input('Адрес работающего llama.cpp [http://127.0.0.1:8080]: ').strip() or 'http://127.0.0.1:8080')
         try:model=resolve_model(api,args.model)
-        except Exception as exc:raise RuntimeError('Не удалось подключиться к llama.cpp. Сначала запустите llama-server с выбранной GGUF-моделью. '+str(exc)) from exc
+        except Exception as exc:
+            if args.api:raise RuntimeError('Не удалось подключиться к llama.cpp: '+str(exc)) from exc
+            start_existing(api)
+            model=resolve_model(api,args.model)
         profile=args.profile or profile_for(model)
     if not re.fullmatch(r'[A-Za-z0-9_.-]{1,100}',profile) or profile in ('.','..'):raise ValueError('Некорректный профиль')
     main.RESULT_ROOT=ROOT/'results'/profile;main.RESULT_ROOT.mkdir(parents=True,exist_ok=True)
@@ -141,4 +175,5 @@ def run():
 if __name__=='__main__':
     try:run()
     except Exception as exc:print('Ошибка:',exc, file=sys.stderr);sys.exit(1)
+
 

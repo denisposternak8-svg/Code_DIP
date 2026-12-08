@@ -26,3 +26,5 @@ data/catalog.json, data/v20.json, data/v20.1.json, runtime/e5, runtime/cuda, run
 Для Windows: перенесите из отдельного комплекта v21 папки data и runtime (Python с библиотеками, E5), а также app/e5_*.npy. Затем дважды щёлкните Start_v21.cmd или Start_v21.1.cmd. View_results.cmd открывает сохранённые результаты. Движок и веса LLM не нужны в репозитории, если сервер llama.cpp уже запущен на ПК. Например: llama-server.exe -m "D:\Models\Qwen.gguf" --host 127.0.0.1 --port 8080 -c 16384 (с подходящими параметрами GPU).
 
 CLI: runtime/python/python.exe -B -s app/external.py v21 --api http://127.0.0.1:8080. Дополнительно --model для точного ID, --profile для раздельных результатов разных квантований. Используйте v21.1 для 30 новых патентов; view для просмотра.
+
+Если сервер ещё не работает, интерактивный запуск предложит указать установленные llama-server.exe, GGUF и параметры GPU.
