@@ -1,0 +1,12 @@
+runtime/
+models/
+data/
+results/
+*.gguf
+*.npy
+*.exe
+*.dll
+__pycache__/
+*.pyc
+*.log
+*.tmp
