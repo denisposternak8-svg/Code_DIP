@@ -1,0 +1,45 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Испытания извлечения физических эффектов</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f3;color:#183333;font:16px/1.5 "Segoe UI",sans-serif}header{background:#123d40;color:white;padding:28px 5vw}h1{margin:0;font-size:28px}header p{color:#c8dcd7}main{max-width:1200px;margin:auto;padding:20px}.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}button{font:inherit;border:1px solid #c8d4d0;border-radius:6px;padding:9px 14px;background:white;color:#183333;cursor:pointer}button.active{background:#226261;color:#fff}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:20px 0}.stat,.card{background:white;border:1px solid #d8e1dd;border-radius:8px;padding:16px}.stat strong{font-size:24px;display:block}.card{margin:12px 0}h2{font-size:20px;margin:0}.done{color:#28724e}.working{color:#a9640c}.waiting{color:#687c78}.error{color:#a13a22}.match{background:#e8f0e5;padding:10px;border-radius:5px}details{margin:12px 0}summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#ecf1ee;padding:14px;max-height:600px;overflow:auto;font-size:13px}.muted{color:#59716b;font-size:14px}
+</style>
+<header><h1>Извлечение физических эффектов · v21</h1><p id="stage">Загрузка отчёта</p><div class="bar"><button id="v21">v21 · 69 патентов</button><button id="v21.1">v21.1 · 30 патентов</button><button id="stop" hidden>Остановить после текущего патента</button></div></header>
+<main><div class="stats" id="stats"></div><p class="muted" id="note"></p><p id="error" class="error"></p><div id="list"></div></main>
+<script>
+const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let selected=new URLSearchParams(location.search).get('test')==='v21.1'?'v21.1':'v21', timer=null, lastSignature='', expanded=new Set();
+function time(s){s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+' мин '+String(s%60).padStart(2,'0')+' с'}
+function names(a){return a.length?a.map(x=>esc(x.id||'ID не установлен')+' · '+esc(x.name)+(x.number?' (№ '+esc(x.number)+')':'')).join('<br>'):'—'}
+function render(d){
+ $('stage').textContent=(d.model?d.model+' · ':'')+d.state.stage+(d.state.patent?' · '+d.state.patent:'');
+ $('error').textContent=d.state.error||'';
+ $('stop').hidden=!d.state.patent&&!String(d.state.stage).includes('Загрузка');
+ $('stats').innerHTML=[['Обработано',d.done+' / '+d.total],['Совпадения',d.matched+' / '+d.target],['Ошибки',d.errors],['Суммарное время',time(d.seconds)]].map(x=>'<div class="stat"><strong>'+esc(x[1])+'</strong>'+esc(x[0])+'</div>').join('');
+ $('note').textContent=selected==='v21'?'Исходная экспертная выборка, использованная при разработке каталога. Совпадение ID и наличие текстовой опоры требуют смысловой проверки.':'Новая целевая выборка. Предварительная разметка ассистента, дополнительные эффекты проверяются вручную.';
+ const signature=JSON.stringify(d.items.map(x=>[x.patent,x.finished,x.active,x.seconds,x.error]));
+ if(signature===lastSignature)return;lastSignature=signature;
+ const pos=scrollY;
+ $('list').innerHTML=d.items.map(x=>{
+ const status=x.finished?(x.error?'Ошибка':'Выполнено'):x.active?'Обработка':'Ожидает обработки';
+ const cls=x.finished?(x.error?'error':'done'):x.active?'working':'waiting';
+ const duration=x.finished?time(x.seconds):x.active?'<span data-start="'+x.started+'">…</span>':'';
+ const found=x.found.map(r=>esc(r.id||'—')+' · '+esc(r.name)+' · '+esc(r.status)+(r.roles.length?' · '+esc(r.roles.join(', ')):'')).join('<br>')||(x.finished?'Нет находок':'Ожидает обработки');
+ return '<article class="card"><h2>'+esc(x.patent)+' ('+x.index+' из '+d.total+')</h2><p class="'+cls+'"><b>'+status+'</b> '+duration+'</p><p>'+esc(x.title)+'</p><p><b>Разметка</b><br>'+names(x.expert)+'</p><p><b>Модель</b><br>'+found+'</p><p class="match"><b>Совпадения</b><br>'+names(x.matches)+'</p><details data-pid="'+esc(x.patent)+'"><summary>Текст, запрос, ответ и доказательства</summary><pre>Откройте для загрузки</pre></details></article>'
+ }).join('');
+ for(const detail of document.querySelectorAll('details[data-pid]')){
+   const pid=detail.dataset.pid;if(expanded.has(pid))detail.open=true;
+   const load=async()=>{try{const res=await fetch('/api/patent/'+selected+'/'+pid);const d=await res.json();detail.querySelector('pre').textContent=JSON.stringify(d,null,2)}catch(e){detail.querySelector('pre').textContent=e.message}};
+   detail.ontoggle=()=>{if(detail.open){expanded.add(pid);load()}else expanded.delete(pid)};
+   if(detail.open)load()
+ }
+ window.scrollTo(0,pos)
+}
+async function poll(){try{const current=selected;const res=await fetch('/api/summary/'+current);if(!res.ok)throw Error(res.status);const d=await res.json();if(current===selected)render(d)}catch(e){$('error').textContent='Не удалось обновить отчёт: '+e.message}}
+function choose(test){selected=test;lastSignature='';expanded.clear();for(const t of ['v21','v21.1'])$(t).classList.toggle('active',t===test);poll()}
+for(const t of ['v21','v21.1'])$(t).onclick=()=>choose(t);
+$('stop').onclick=async()=>{if(confirm('Остановить прогон после текущего патента?')){await fetch('/api/stop',{method:'POST'});$('stop').disabled=true}};
+setInterval(()=>{for(const el of document.querySelectorAll('[data-start]'))el.textContent=time(Date.now()/1000-Number(el.dataset.start))},1000);
+choose(selected);setInterval(poll,2500)
+</script></html>
+
+

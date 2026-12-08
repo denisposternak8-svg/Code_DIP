@@ -13,6 +13,8 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
+RESULT_ROOT = ROOT / "results"
+HTML_PATH = ROOT / "app/index.html"
 PORT = 8770
 MODEL_PORT = 8771
 TESTS = ("v20", "v20.1")
@@ -49,11 +51,14 @@ def labels(row, mapping):
              "role":e.get("role"), "evidence":e.get("evidence")} for e in row["expert"]]
 
 
+def plan_path(test):
+    return ROOT/"data"/({"v21":"v20","v21.1":"v20.1"}.get(test,test)+".json")
+
 def summary(test):
     from pipeline import expert_mapping
-    plan = read(ROOT/"data"/(test+".json"))
+    plan = read(plan_path(test))
     mapping = expert_mapping()
-    folder = ROOT/"results"/test
+    folder = RESULT_ROOT/test
     items=[]
     with LOCK:
         current=dict(STATE)
@@ -81,7 +86,7 @@ def summary(test):
                 seconds=round(sum(i["seconds"] or 0 for i in items),2),
                 matched=sum(len(i["matches"]) for i in items),
                 target=sum(sum(bool(e["id"]) for e in i["expert"]) for i in items if i["finished"]),
-                state=current,items=items)
+                state=current,items=items,model=current.get("model",""))
 
 
 def start_engine(folder):
@@ -120,12 +125,12 @@ def start_engine(folder):
 
 def worker(test):
     global SERVER
-    folder=ROOT/"results"/test
+    folder=RESULT_ROOT/test
     folder.mkdir(parents=True,exist_ok=True)
     try:
         os.environ["HF_HUB_OFFLINE"]=os.environ["TRANSFORMERS_OFFLINE"]="1"
         state(test=test,stage="Загрузка поискового индекса",patent=None,started=None)
-        plan = read(ROOT/"data"/(test+".json"))
+        plan = read(plan_path(test))
         if all((folder/(row["patent"]+".json")).exists() and "error" not in read(folder/(row["patent"]+".json")) for row in plan):
             state(stage="Прогон завершён",patent=None,started=None)
             return
@@ -141,8 +146,8 @@ def worker(test):
         write(folder/"configuration.json",dict(model="Bonsai 2 27B PQ2_0",gpu_layers=layers,
             context=8192,temperature=0,seed=42,model_bytes=(ROOT/"models/Bonsai-2-27B.gguf").stat().st_size,
             catalog_sha256=hashlib.sha256((ROOT/"data/catalog.json").read_bytes()).hexdigest(),
-            plan_sha256=hashlib.sha256((ROOT/"data"/(test+".json")).read_bytes()).hexdigest()))
-        for row in read(ROOT/"data"/(test+".json")):
+            plan_sha256=hashlib.sha256((plan_path(test)).read_bytes()).hexdigest()))
+        for row in read(plan_path(test)):
             if STOP.is_set():
                 break
             pid=row["patent"]
@@ -193,7 +198,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         route=self.path.split("?")[0]
         if route=="/":
-            self.respond((ROOT/"app/index.html").read_bytes(),"text/html; charset=utf-8")
+            self.respond(HTML_PATH.read_bytes(),"text/html; charset=utf-8")
         elif route.startswith("/api/summary/") and route.split("/")[-1] in TESTS:
             self.respond(summary(route.split("/")[-1]))
         elif route.startswith("/api/patent/"):
@@ -202,11 +207,11 @@ class Handler(BaseHTTPRequestHandler):
                 self.respond({"error":"Не найдено"},status=404)
                 return
             test,pid=parts[3:]
-            row=next((r for r in read(ROOT/"data"/(test+".json")) if r["patent"]==pid),None)
+            row=next((r for r in read(plan_path(test)) if r["patent"]==pid),None)
             if row is None:
                 self.respond({"error":"Не найдено"},status=404)
                 return
-            path=ROOT/"results"/test/(pid+".json")
+            path=RESULT_ROOT/test/(pid+".json")
             self.respond(dict(plan=row,protocol=read(path) if path.exists() else None))
         else:
             self.respond({"error":"Не найдено"},status=404)
@@ -248,4 +253,6 @@ def main():
 
 if __name__=="__main__":
     main()
+
+
 
