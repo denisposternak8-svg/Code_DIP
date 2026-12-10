@@ -52,7 +52,7 @@ def labels(row, mapping):
 
 
 def plan_path(test):
-    return ROOT/"data"/({"v21":"v20","v21.1":"v20.1"}.get(test,test)+".json")
+    return ROOT/"data"/({"v21":"v20","v21.1":"v20.1","v22-rag":"v20","v22-direct":"v20"}.get(test,test)+".json")
 
 def summary(test):
     from pipeline import expert_mapping
@@ -75,16 +75,20 @@ def summary(test):
                                   roles=sorted({w["role"] for w in result.get("witnesses",[])})))
         present={f["proposed_id"] for f in found if f["proposed_id"]}
         matches=[e for e in expected if e["id"] and e["id"] in present]
+        raw_ids=set(data.get("selected_ids",[])) if data else set()
+        raw_matches=[e for e in expected if e["id"] and e["id"] in raw_ids]
+        candidate_ids=set(data.get("candidate_ids",[])) if data else set()
+        candidate_matches=[e for e in expected if e["id"] and e["id"] in candidate_ids]
         active=current["test"]==test and current["patent"]==row["patent"] and not data
         items.append(dict(index=index,patent=row["patent"],title=row.get("title",""),
-                          expert=expected,found=found,matches=matches,finished=bool(data),
+                          expert=expected,found=found,matches=matches,raw_matches=raw_matches,candidate_matches=candidate_matches,accepted_count=len(present),raw_count=len(raw_ids),finished=bool(data),
                           error=data.get("error") if data else None,
-                          seconds=data.get("total_seconds") if data else None,active=active,
+                          seconds=data.get("total_seconds") if data else None, model_seconds=data.get("model_seconds") if data else None, search_seconds=data.get("search_seconds") if data else None, chunk_count=data.get("chunk_count") if data else None,active=active,
                           started=current["started"] if active else None))
     return dict(test=test,total=len(items),done=sum(i["finished"] for i in items),
                 errors=sum(bool(i["error"]) for i in items),
                 seconds=round(sum(i["seconds"] or 0 for i in items),2),
-                matched=sum(len(i["matches"]) for i in items),
+                matched=sum(len(i["matches"]) for i in items),accepted_total=sum(i["accepted_count"] for i in items),raw_total=sum(i["raw_count"] for i in items),raw_matched=sum(len(i["raw_matches"]) for i in items),candidate_matched=sum(len(i["candidate_matches"]) for i in items),
                 target=sum(sum(bool(e["id"]) for e in i["expert"]) for i in items if i["finished"]),
                 state=current,items=items,model=current.get("model",""))
 
@@ -253,6 +257,8 @@ def main():
 
 if __name__=="__main__":
     main()
+
+
 
 
 
