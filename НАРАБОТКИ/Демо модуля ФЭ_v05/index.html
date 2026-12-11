@@ -1,0 +1,134 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Физические эффекты — демо</title>
+<style>
+:root{font:15px/1.5 'Segoe UI',sans-serif;color:#172b35;background:#f3f5f7}*{box-sizing:border-box}body{margin:0}header{background:#153d4a;color:white;padding:24px 4vw;display:flex;justify-content:space-between;align-items:center}h1{font-size:25px;margin:0}h2{font-size:20px;margin:0 0 14px}h3{font-size:16px;margin:12px 0 6px}small,.muted{color:#60727d}header small{color:#c9dee6}main{max-width:1450px;margin:auto;padding:25px 3vw}.notice{background:#fff5dc;border-left:4px solid #c09329;padding:12px 16px;margin-bottom:20px}nav{display:flex;gap:8px;margin-bottom:20px}button{background:#176c73;color:#fff;border:0;border-radius:6px;padding:10px 16px;cursor:pointer;font:inherit}button.secondary{background:#e4edef;color:#23424c}button:disabled{opacity:.5;cursor:wait}input,select,textarea{font:inherit;border:1px solid #bac8ce;border-radius:5px;padding:9px;width:100%;background:white;color:#172b35}textarea{resize:vertical}label{display:block;font-weight:600;margin:12px 0 5px}.grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}.panel{background:white;border:1px solid #dce3e7;border-radius:10px;padding:22px;margin-bottom:18px}.row{display:flex;gap:10px;align-items:center}.row>*{flex:1}.tag{font-size:12px;background:#e3f0ed;color:#24645b;padding:4px 8px;border-radius:4px}.candidate{border:1px solid #dce3e7;padding:12px;border-radius:6px;margin-top:8px}pre{white-space:pre-wrap;word-break:break-word;background:#f3f6f7;padding:12px;max-height:240px;overflow:auto}#toast{position:fixed;bottom:24px;right:24px;max-width:600px;background:#173e4b;color:white;padding:14px;border-radius:6px;display:none;z-index:9}a{color:#0e6e87}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:9px;text-align:left;border-bottom:1px solid #dce3e7;vertical-align:top}td textarea{min-width:180px}.metric{font-size:28px;font-weight:700;color:#176c73}.hidden{display:none!important}#status{font-size:14px;white-space:pre-wrap}summary{cursor:pointer}.empty{padding:30px;color:#60727d;text-align:center}@media(max-width:950px){.grid{grid-template-columns:1fr}header{display:block}.scroll{overflow:auto}}
+</style>
+<header><div><h1>Физические эффекты</h1><small>Патент → описание механизма → карточка эффекта → оценка</small></div><div id="model">Проверка модели…</div></header>
+<main><div class="notice">Демонстрационный модуль · 50 кандидатов для проверки · 8 критериев: 6 из задания и 2 дополнительных. Предлагаемые веса: 12 / 8 / 10 / 20 / 15 / 15 / 10 / 10 %. Методика требует согласования.</div>
+<nav><button onclick="tab('extract')" id="navextract">Анализ патента</button><button onclick="tab('resultview')" class="secondary">Результат анализа</button><button onclick="tab('scores')" class="secondary" id="navscores">Проверка методики</button><button class="secondary" onclick="tab('terms')">Тезаурус</button></nav>
+<section id="extract" class="grid"><div><div class="panel"><h2>Патентный документ</h2><label for="filter">Поиск по номеру или названию</label><input id="filter" placeholder="Например, пьезоэлектрический" oninput="filterPatents()"><label for="patent">Кандидат для проверки</label><select id="patent" onchange="loadPatent()"></select><div id="source" class="muted"></div><label for="field">Раздел документа</label><select id="field" onchange="loadField()"><option value="abstract">Реферат</option><option value="description">Описание</option><option value="claims">Формула изобретения</option></select><label for="fulltext">Исходный текст</label><textarea id="fulltext" rows="12" readonly></textarea><button class="secondary" onclick="useSelection()">Взять выделенный фрагмент</button><label>Границы фрагмента в разделе</label><div class="row"><input id="start" type="number" min="0" value="0" aria-label="Начало"><input id="end" type="number" min="20" aria-label="Конец"><button class="secondary" onclick="preview()">Показать</button></div><small>Позиции с нуля, конец не включён. От 20 до 4500 символов. Полный текст автоматически не обрезается.</small><pre id="fragment"></pre><div class="row"><button id="analyze" onclick="analyze()">Анализировать механизм и условия</button><button class="secondary" onclick="manual()">Разобрать вручную</button></div><p id="status" role="status"></p></div></div>
+<div><div class="panel"><h2>Проверка извлечения</h2><span class="tag">Подтверждает человек</span><p class="muted">Исправь поля по исходному тексту. Точная цитата обязательна; её наличие проверяется при сохранении.</p><label>Входное воздействие<input id="inp"></label><label>Объект<input id="obj"></label><label>Выходное воздействие<input id="out"></label><label>Цитата<textarea id="evidence" rows="4"></textarea></label><label>Название эффекта, если известно<input id="ename"></label><button class="secondary" onclick="searchCards()">Найти карточки по этим полям</button><p id="matchresult"></p><div id="candidates"></div><label>Карточка справочника — IDFE</label><input id="cardsearch" placeholder="Поиск по названию эффекта" oninput="filterCards()"><select id="idfe" onchange="showCard()"></select><pre id="cardview"></pre><label>Проверяющий<input id="reviewer" placeholder="Имя или инициалы"></label><button onclick="confirmFinding()">Подтвердить находку</button><details><summary>Технический протокол последнего запроса</summary><pre id="raw">Запросов ещё не было</pre></details></div></div></section>
+<section id="resultview" class="hidden"><div class="panel"><h2>Результат анализа</h2><p id="resultstatus">Запусти анализ патента. Сохранённый результат появится здесь.</p><div id="resultsummary"></div><h3>Условия и свидетельства применения</h3><div class="row"><label>IDFE для подтверждения связи<input id="facteffect" placeholder="Например, 244"></label><label>Проверяющий<input id="factreviewer"></label></div><div id="applicationfacts"></div><details><summary>Распознанные термины механизма</summary><div id="mechanismterms"></div></details><h3>Критериальные оценки</h3><p class="muted">Баллы рассчитываются при достаточных данных и заданных правилах. Вес определяет вклад критерия в итог. Итоговый модуль должен рассчитывать частные баллы автоматически. Полные правила ещё согласуются; служебное сравнение доступно в разделе «Проверка методики».</p><div class="scroll"><table><thead><tr><th>Критерий</th><th>Вес</th><th>Балл 0–1</th><th>Основание и недостающие данные</th></tr></thead><tbody id="autocriteria"></tbody></table></div><div id="autototal"></div><p id="savedpath" class="muted"></p><details><summary>Полный протокол JSON</summary><pre id="resultjson"></pre></details></div></section><section id="scores" class="hidden"><div class="panel"><h2>Проверка методики — служебный режим</h2><p>В основном сценарии программа должна вычислять частные баллы по данным и формулам. Здесь можно сохранить экспертные значения для сравнения и проверки расчёта. Во всех критериях 1 означает более благоприятную оценку. Отсутствие данных оставь пустым. Основание: источник, цитата, условия и объяснение балла.</p><label>Эффект с подтверждёнными находками<select id="evaluated" onchange="loadEvaluation()"></select></label><div id="found"></div><div class="scroll"><table><thead><tr><th>Критерий и вес</th><th>Балл 0–1</th><th>Основание и источники</th></tr></thead><tbody id="criteria"></tbody></table></div><p class="muted">Частота в целевой подборке из 50 кандидатов не характеризует весь патентный массив. Автоматическое назначение баллов за число упоминаний отключено.</p><button onclick="calculate()">Рассчитать</button><p id="manualsave" class="muted">Изменения автоматически сохраняются после заполнения обоснования.</p><div id="evaluation"></div></div><div class="panel"><h2>Подтверждённые находки</h2><div id="findings"></div></div></section>
+</main><section id="terms" class="hidden"><div class="panel"><h2>Тезаурус физических терминов</h2><p id="thesstats"></p><p>Справочник помогает сопоставлять названия воздействий, объектов и величин. Связь терминов сама по себе не подтверждает физический эффект в патенте.</p><label for="thesquery">Термин или физическая величина</label><input id="thesquery" placeholder="Например, температура или давление" value="давление"><button class="secondary" onclick="lookupTerms()">Найти термины</button><div id="thesresults"></div></div></section><div id="toast" role="alert"></div>
+<script>
+const $=id=>document.getElementById(id);let init,patent,current,result,jobTimer,busy=false;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function api(path,data){let r=await fetch(path,data?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}:{});let x=await r.json();if(!r.ok)throw Error(x.error||r.status);return x}
+function toast(s){$('toast').textContent=s;$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',7000)}
+function tab(id){for(const name of ['extract','resultview','scores','terms'])$(name).classList.toggle('hidden',name!==id);if(id==='scores')renderFindings()}
+
+function filterPatents(){let q=$('filter').value.toLowerCase();$('patent').innerHTML=init.patents.filter(r=>(r.patent_id+' '+r.title).toLowerCase().includes(q)).map(r=>`<option value="${esc(r.patent_id)}">${esc(r.patent_id+' · '+r.title)}</option>`).join('');if($('patent').value)loadPatent();else{$('fulltext').value='';current=null}}
+async function loadPatent(){if(busy){toast('Дождись завершения запроса, прежде чем менять документ');$('patent').value=patent.patent_id;return}try{patent=await api('/api/patent?id='+encodeURIComponent($('patent').value));$('source').innerHTML=`<a target="_blank" rel="noopener" href="${esc(patent.url)}">Открыть страницу патента</a>`;loadField();resetForm()}catch(e){toast(e.message)}}
+function resetForm(){for(let id of ['inp','obj','out','evidence','ename'])$(id).value='';$('candidates').innerHTML='';$('raw').textContent='Запросов для текущего документа ещё не было';result=null;$('matchresult').textContent=''}
+function loadField(){if(busy){$('field').value=current.field;return}if(!patent)return;let t=patent[$('field').value]||'';$('fulltext').value=t;$('start').value=0;$('end').value=Math.min(t.length,4500);preview();resetForm()}
+function preview(){
+ if(busy)return;
+ const text=$('fulltext').value;
+ const rawStart=Number($('start').value),rawEnd=Number($('end').value);
+ const start=Number.isFinite(rawStart)?Math.min(text.length,Math.max(0,Math.trunc(rawStart))):0;
+ const end=Number.isFinite(rawEnd)?Math.min(text.length,Math.max(start,Math.trunc(rawEnd))):text.length;
+ $('start').value=start;$('end').value=end;
+ $('start').max=text.length;$('end').max=text.length;
+ const fragment=text.slice(start,end);
+ current={patent_id:patent?.patent_id,field:$('field').value,start,end};
+ $('fragment').textContent=fragment;
+ const valid=fragment.length>=20&&fragment.length<=4500;
+ $('analyze').disabled=!valid;
+ $('status').textContent='Выбрано '+fragment.length+' из '+text.length+' символов раздела'+(valid?'':'. Для анализа выбери от 20 до 4500 символов.');
+ if(rawStart!==start||rawEnd!==end)toast('Границы приведены к длине раздела: '+start+'–'+end);
+}
+function useSelection(){if(busy)return;let t=$('fulltext');if(t.selectionStart===t.selectionEnd)return toast('Сначала выдели текст мышью');$('start').value=t.selectionStart;$('end').value=t.selectionEnd;preview()}
+function manual(){if(busy)return;resetForm();$('evidence').value=$('fragment').textContent;toast('Заполни тройку и сократи цитату до подтверждающего фрагмента')}
+function renderApplicationFacts(data){
+ const labels={operating_condition:'Условие',material:'Материал',component:'Компонент',manufacturing:'Изготовление',prototype:'Образец',experiment:'Испытание',performance:'Характеристика',limitation:'Ограничение'};
+ const roles={operation:'Работа',manufacture:'Изготовление',storage:'Хранение',test:'Испытание',unspecified:'Не уточнено'};
+ const contexts={application:'Решение патента',prior_art:'Аналог',requirement:'Требование',unspecified:'Не уточнено'};
+ if(!data){$('applicationfacts').textContent='В старом результате сведения об условиях не извлекались.';return}
+ const facts=data.facts||[];
+ let html='<p>Проверено окон '+(data.attempts?.length||0)+' из '+(data.coverage?.eligible_windows||0)+' отобранных поиском. Обрабатываются выбранные фрагменты документа. Найдено фактов: '+facts.length+'. Все связи требуют проверки.</p>';
+ html+=facts.length?'<div class="scroll"><table><thead><tr><th>Факт и объект</th><th>Параметр</th><th>Назначение</th><th>Источник</th></tr></thead><tbody>'+facts.map((f,index)=>'<tr><td>'+esc(labels[f.category]||f.category)+'<br>'+esc(f.subject)+'</td><td>'+esc(f.parameter)+'<br>'+esc(f.value_text||'Без численного значения')+' '+esc(f.unit||'')+factTerms(f)+'</td><td>'+esc(roles[f.role])+'<br>'+esc(contexts[f.context])+'<br>'+esc(f.relation==='explicit'?'Связь заявлена моделью':f.relation==='other'?'Другой узел':'Связь не установлена')+'</td><td>'+f.evidence.map(e=>'<blockquote>'+esc(e.text)+'</blockquote><small>'+esc(e.field)+' ['+e.start+'–'+e.end+']</small>').join('')+'<p id="factreview'+index+'">'+esc(f.human_review?f.human_review.decision+' · '+(f.human_review.IDFE||''):'Требуется проверка')+'</p><button class="secondary" onclick="reviewFact('+index+',true)">Подтвердить связь</button> <button class="secondary" onclick="reviewFact('+index+',false)">Отклонить</button></td></tr>').join('')+'</tbody></table></div>':'<p>В обработанных окнах факты не найдены.</p>';
+ const errors=(data.attempts||[]).filter(a=>a.error);
+ if(errors.length)html+='<p>Ошибок извлечения: '+errors.length+'. Полный протокол сохранён в JSON.</p>';
+ $('applicationfacts').innerHTML=html;
+}
+async function reviewFact(index,accepted){
+ try{
+  if(!result?.job_id)throw Error('Открой новый результат анализа');
+  await api('/api/review_fact',{job_id:result.job_id,index,decision:accepted?'accepted':'rejected',IDFE:$('facteffect').value,reviewer:$('factreviewer').value});
+  $('factreview'+index).textContent=accepted?'Связь подтверждена и сохранена':'Отклонено и сохранено';
+ }catch(error){toast(error.message)}
+}
+function renderResult(value){
+ renderApplicationFacts(value.application_facts);renderTerminology(value);
+ const assessment=value.automatic_assessment;
+ const extraction=value.extraction||{};
+ const match=value.matching_value||{};
+ $('resultstatus').textContent=(value.patent_id||'')+' · '+({abstract:'Реферат',description:'Описание',claims:'Формула'}[value.field]||value.field||'');
+ const timing=[value.seconds===undefined?'':'Извлечение '+value.seconds.toFixed(1)+' с',value.matching_seconds===undefined?'':'Сопоставление '+value.matching_seconds.toFixed(1)+' с'].filter(Boolean).join(' · ');
+ const problem=value.validation_error||value.matching_error||'';
+ $('resultsummary').innerHTML='<p><b>'+esc(extraction.input||'Воздействие не определено')+' → '+esc(extraction.object||'Объект не определён')+' → '+esc(extraction.output||'Результат не определён')+'</b></p>'+(extraction.evidence?'<blockquote>'+esc(extraction.evidence)+'</blockquote>':'')+'<p>'+esc(match.IDFE?'Предложен IDFE '+match.IDFE:'IDFE пока не подтверждён')+'</p><p>'+esc(problem||match.reason||'Требуется смысловая проверка')+'</p><p class="muted">'+esc(timing)+'</p>';
+ const rows=assessment?.criteria||init.criteria.map(([code,name])=>({code,name,weight:init.weights[code],value:null,basis:'Для старого результата нет оценки. Повтори анализ.'}));
+ $('autocriteria').innerHTML=rows.map(row=>'<tr><td>'+esc(row.code+' · '+row.name)+'</td><td>'+Math.round(row.weight*100)+' %</td><td>'+ (row.value===null?'Нет данных':Number(row.value).toFixed(2))+'</td><td>'+esc(row.basis)+'</td></tr>').join('');
+ $('autototal').innerHTML='<h3>Итоговая оценка</h3><div class="metric">'+(assessment?.integral==null?'Недостаточно данных':Number(assessment.integral).toFixed(2))+'</div><p>Заполнено '+(assessment?.coverage||0)+'/8 критериев</p>';
+ $('savedpath').textContent=value.saved_file?'JSON сохранён автоматически: '+value.saved_file:'Результат сохранён в папке данных модуля.';
+ $('resultjson').textContent=JSON.stringify(value,null,2);
+}
+async function analyze(){
+ try{
+  preview();
+  if(!current||current.end-current.start<20||current.end-current.start>4500)throw Error('Выбери от 20 до 4500 символов');
+  const response=await api('/api/analyze',current);
+  busy=true;$('analyze').disabled=true;
+  $('resultstatus').textContent='Выполняется анализ. Результат и JSON будут сохранены автоматически.';
+  const begun=Date.now();
+  async function poll(){
+   try{
+    const job=await api('/api/job?id='+response.job);
+    $('status').textContent=(job.stage||'Обработка')+' · '+Math.round((Date.now()-begun)/1000)+' с';
+    if(!['done','error'].includes(job.status)){jobTimer=setTimeout(poll,1500);return}
+    busy=false;$('analyze').disabled=false;
+    if(job.result){result=job.result;renderResult(result);tab('resultview')}
+    if(job.status==='error')throw Error(job.error);
+    $('raw').textContent=JSON.stringify(result,null,2);
+    const value=result.extraction||{};
+    for(const [id,key] of [['inp','input'],['obj','object'],['out','output'],['evidence','evidence'],['ename','effect_name']])$(id).value=value[key]||'';
+    $('status').textContent=result.validation==='invalid'?'Извлечение отклонено: '+result.validation_error:'Анализ завершён. Открой результат или проверь находку вручную.';
+    renderCandidates(result.candidates||[]);
+    $('matchresult').textContent=result.matching_error||result.matching_value?.reason||'';
+   }catch(error){busy=false;$('analyze').disabled=false;toast(error.message);$('status').textContent=error.message}
+  }
+  poll();
+ }catch(error){toast(error.message)}
+}
+
+function renderCandidates(cs){$('candidates').innerHTML='<h3>Лексические кандидаты</h3><small>Порядок по совпадению слов, не вероятность правильного ответа.</small>'+cs.map(c=>`<div class="candidate"><b>${esc(c.IDFE)} · ${esc(c.name)}</b><div>${esc(c.textInp)} → ${esc(c.textOut)}</div><button class="secondary" onclick="pick('${esc(c.IDFE)}')">Посмотреть карточку</button></div>`).join('')}
+async function searchCards(){try{renderCandidates(await api('/api/search',{mechanism:{input:$('inp').value,object:$('obj').value,output:$('out').value,effect_name:$('ename').value,evidence:$('evidence').value}}))}catch(e){toast(e.message)}}
+function filterCards(){let q=$('cardsearch').value.toLowerCase();$('idfe').innerHTML='<option value="">Выбери карточку после проверки</option>'+init.cards.filter(c=>(c.IDFE+' '+c.name).toLowerCase().includes(q)).map(c=>`<option value="${esc(c.IDFE)}">${esc(c.IDFE+' · '+c.name)}</option>`).join('');if($('idfe').value)showCard();else $('cardview').textContent='Карточка ещё не выбрана'}
+function pick(id){$('cardsearch').value='';filterCards();$('idfe').value=id;showCard()}
+async function showCard(){if(!$('idfe').value){$('cardview').textContent='Карточка ещё не выбрана';return}try{let c=await api('/api/card?id='+$('idfe').value);$('cardview').textContent=`${c.name}\n\n${c.text}\n\nВход: ${c.textInp}\nОбъект: ${c.textObj}\nВыход: ${c.textOut}`}catch(e){toast(e.message)}}
+async function confirmFinding(){try{if(busy)throw Error('Дождись завершения извлечения');if(!$('idfe').value)throw Error('Выбери IDFE после проверки');let b={patent_id:patent.patent_id,field:$('field').value,IDFE:$('idfe').value,input:$('inp').value,object:$('obj').value,output:$('out').value,evidence:$('evidence').value,effect_name:$('ename').value||null,reviewer:$('reviewer').value};let x=await api('/api/confirm',b);init.state=x.state;renderFindings();toast('Находка сохранена как подтверждённая пользователем')}catch(e){toast(e.message)}}
+function renderFindings(){let fs=init.state.findings,previous=$('evaluated').value;let ids=[...new Set(fs.map(f=>f.IDFE))];$('evaluated').innerHTML=ids.map(id=>`<option value="${esc(id)}">${esc(id+' · '+init.cards.find(c=>c.IDFE===id)?.name)}</option>`).join('');if(ids.includes(previous))$('evaluated').value=previous;$('findings').innerHTML=fs.length?fs.map(f=>`<div class="candidate"><b>${esc(f.patent_id)} · IDFE ${esc(f.IDFE)}</b><p>${esc(f.input)} → ${esc(f.object)} → ${esc(f.output)}</p><blockquote>${esc(f.evidence)}</blockquote><small>Проверил: ${esc(f.reviewer)} · ${esc(f.confirmed_at)}</small></div>`).join(''):'<div class="empty">Подтверждённых находок ещё нет. Начни с проверки патента.</div>';loadEvaluation()}
+function loadEvaluation(){clearTimeout(manualTimer);let id=$('evaluated').value,s=init.state.scores[id]||{},fs=init.state.findings.filter(f=>f.IDFE===id);$('found').innerHTML=id?`<p><b>${new Set(fs.map(f=>f.patent_id)).size}</b> подтверждённых патентов в демке · ${fs.length} находок</p>`:'<p class="muted">Сначала подтверди находку на первой вкладке.</p>';$('criteria').innerHTML=init.criteria.map(([k,n])=>`<tr><td>${esc(k+' · '+n+' · '+Math.round(init.weights[k]*100)+' %')}</td><td><input id="score${k}" type="number" min="0" max="1" step="0.05" placeholder="Нет данных" value="${esc(s[k]?.value??'')}" aria-label="${esc(n)}"></td><td><textarea id="basis${k}" rows="2" placeholder="Источник и обоснование">${esc(s[k]?.basis||'')}</textarea></td></tr>`).join('');$('evaluation').innerHTML='';bindManualSave()}
+let manualTimer;
+function bindManualSave(){
+ for(const [key] of init.criteria){
+  for(const id of ['score'+key,'basis'+key])$(id).addEventListener('input',()=>{
+   clearTimeout(manualTimer);
+   $('manualsave').textContent='Ожидание сохранения…';
+   manualTimer=setTimeout(()=>{
+    if(!$('evaluated').value)return;
+    if(init.criteria.some(([code])=>$('score'+code).value!==''&&!$('basis'+code).value.trim())){$('manualsave').textContent='Для сохранения балла добавь обоснование.';return}
+    calculate();
+   },1000);
+  });
+ }
+}
+async function calculate(){try{let scores={};for(let[k]of init.criteria){let v=$('score'+k).value,b=$('basis'+k).value;if(v!==''&&!b.trim())throw Error(k+': добавь основание балла');scores[k]={value:v===''?null:Number(v),basis:b}}let id=$('evaluated').value,r=await api('/api/evaluate',{IDFE:id,scores});init.state.scores[id]=scores;$('manualsave').textContent='Ручные оценки и JSON сохранены автоматически.';$('evaluation').innerHTML=`<h3>Демонстрационный расчёт</h3><div class="metric">${r.integral===null?'Итог не рассчитан':r.integral.toFixed(2)}</div><p>Заполнено ${r.coverage}/${init.criteria.length} критериев · покрытие весов ${Math.round(r.weight_coverage*100)} %. ${r.partial_mean===null?'':`Взвешенный показатель по заполненным: ${r.partial_mean.toFixed(2)} — это частичный показатель.`}</p><p>${esc(r.warning)}</p>`}catch(e){toast(e.message)}}
+
+async function refreshHealth(){try{let h=await api('/api/health');$('model').textContent=h.model_ready?'● Локальная модель готова':'○ Модель выключена · ручная проверка доступна'}catch{}}
+setInterval(refreshHealth,15000);
+(async()=>{try{init=await api('/api/init');$('thesstats').textContent='Подключено терминов: '+init.thesaurus.nodes+'. Родительских связей: '+init.thesaurus.parent_edges+'. Связей допустимых признаков: '+init.thesaurus.allowed_child_edges+'.';filterCards();filterPatents();renderFindings();const latest=await api('/api/latest');if(latest){result=latest;renderResult(latest)};let h=await api('/api/health');$('model').textContent=h.model_ready?'● Локальная модель готова':'○ Модель выключена · ручная проверка доступна'}catch(e){toast(e.message)}})();
+
+function factTerms(f){const t=f.terminology;if(!t)return '';return '<p class="muted">Термины: '+esc((t.parameter_terms||[]).map(x=>x.name+' ['+x.id+']').join('; ')||'Не определены')+'</p>'+(t.warnings||[]).map(x=>'<p>'+esc(x)+'</p>').join('')}
+function renderTerminology(value){const m=value.thesaurus?.mechanism_terms;if(!m){$('mechanismterms').textContent='Нет результата терминологического разбора.';return}const labels={input:'Вход',object:'Объект',output:'Выход'};$('mechanismterms').innerHTML=Object.entries(m).map(([role,terms])=>'<p><b>'+labels[role]+':</b> '+esc(terms.map(t=>t.name+' ['+t.id+']').join('; ')||'Не определено')+'</p>').join('')}
+async function lookupTerms(){try{const r=await api('/api/thesaurus?q='+encodeURIComponent($('thesquery').value));$('thesresults').innerHTML=r.matches.length?r.matches.map(n=>'<div class="candidate"><h3>'+esc(n.name)+' ['+esc(n.id)+']</h3><p>'+esc(n.path.map(p=>p.name).join(' → '))+'</p><p>Дочерние понятия: '+esc(n.children.map(x=>x.name).join('; ')||'Нет')+'</p><p>Допустимые признаки: '+esc(n.allowed_children.map(x=>x.name).join('; ')||'Не заданы')+'</p></div>').join(''):'<p>Термин не найден. Это не доказывает отсутствие величины в тексте.</p>'}catch(e){toast(e.message)}}
+</script></html>
