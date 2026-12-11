@@ -1,0 +1,8 @@
+transformers
+peft
+accelerate
+bitsandbytes
+safetensors
+sentencepiece
+gguf
+huggingface_hub
