@@ -1,0 +1,32 @@
+[
+  {
+    "patent_id": "RU170616U1",
+    "field": "abstract",
+    "candidates": [],
+    "would_call_model": false
+  },
+  {
+    "patent_id": "RU170616U1",
+    "field": "description",
+    "candidates": [
+      "835"
+    ],
+    "would_call_model": true
+  },
+  {
+    "patent_id": "RU2191942C2",
+    "field": "abstract",
+    "candidates": [
+      "244",
+      "502",
+      "690"
+    ],
+    "would_call_model": true
+  },
+  {
+    "patent_id": "RU2191942C2",
+    "field": "description",
+    "candidates": [],
+    "would_call_model": false
+  }
+]

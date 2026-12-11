@@ -1,0 +1,27 @@
+{
+  "author_src_sha256": {
+    "batch_run.py": "a144ae40a72f0159473317acb39566fd1bf4c999143e91304a45ebfd1f919981",
+    "build_lancedb.py": "332d5331ff389b5dfa7ac2edf2dae200b58430b102b4abe76e24e8746563e8f9",
+    "build_thesaurus_db.py": "dedc76a9d8226ebedd3f4fed9933d98e8ebc766d0eb1df9be62d07a9d91a4c6d",
+    "compare_ranked.py": "bc81e0b80d96ac59245c2961aad1bbbab8a64014f30b9951a99dc5dcf9a623b5",
+    "config.py": "0c664a4a04e662f261093a238cfe43bb0c8095d11a0ca1c9c269ca706ef8ba25",
+    "create_chunks.py": "8f31fb2987ccaab52e9b14f694f41f470183cc74aeb568634359f840fa0798d4",
+    "create_embeddings.py": "dce358c88f69a3fd46fd4a7a8d502d0680e4b9d561dce9d8420dcd622f24c890",
+    "debug_pipeline.py": "8b4f3a624f6428695631ef0491c6c0ec75033ab5d5ef78b5c672b1c76377a329",
+    "evaluate_rag.py": "1903490d934eb54beb47d2df7d8f787d273237edec5c446ecb6e7d47e85788d4",
+    "fetext_formatter.py": "9d6ae81388a140cb5082f7fec13329a0af5cb54ab6cd2f64bc1c45008a76a869",
+    "lm_studio_client.py": "3dc326cea84472efbcea62e36ed3942e1254eee8b0a6eaff35627176b633014e",
+    "main.py": "b022d9d1d366a9377b4b70c3c69a34139f6da5f5fe7579c50d943d090bf764c9",
+    "normalizer.py": "e9a4cf9316b9475660eb66bc4951d4c63b1733add08d1f37e569e3373b49f2c6",
+    "parse_xml.py": "2bb9c0f176d0509e004a08c45f1644ba187ecd3bbb202b3eb70064edf509ae15",
+    "raw_extractor.py": "cfef9d228953b58131bd7d67ae59445285cfa8d7ff4ce582d0a61bb91b1d717a",
+    "retriever.py": "ef6e848597dc3afb9d86cb58cdc6180549e30389198b7efd79702de73f90000e",
+    "run_pipeline.py": "2d2dbd62af7e53d15d59023c60e92ad3506e107729822f82cb327f5175dfa541",
+    "tech_function_extractor.py": "42861ebbbc73a3da3521e918da5dc48cc390e3191204dde6cc9f331dfeb61382",
+    "text_preprocessor.py": "7956638570f47073e7da414634762d7b8881a06e1551f9695a2a23976a5d2d86",
+    "thesaurus_match.py": "8e811ccf0d2b892f8cf07fcb8193f472f2fd85d83dbb793d49806147048914ff",
+    "thesaurus_normalizer.py": "97b67c3290f838f42a40eb9a1583b5487a16169d0890f40e4ad66a9cbe0afc90",
+    "verifier.py": "4892306eadf568882a5e16d32f5c4751bf538778ba5b3a01d74d674e9a784323"
+  },
+  "generation": "Авторский LMStudioClient.chat, исходные temperature/max_tokens/stop. Изменены только endpoint/model_id/timeout и локальный путь E5. Контекст 6144. Исходный набор patents_40_texts.txt. Каждый блок передаётся целиком, как в batch_run.py."
+}

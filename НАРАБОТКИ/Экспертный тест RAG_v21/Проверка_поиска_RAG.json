@@ -1,0 +1,1193 @@
+[
+  {
+    "index": 51,
+    "patent": "RU2465730C1",
+    "gold": 2,
+    "hits": 2,
+    "candidates": [
+      "FE02245",
+      "FE02246",
+      "FE00050",
+      "FE00319",
+      "FE00945",
+      "FE00137",
+      "FE00415",
+      "FE00600"
+    ],
+    "seconds": 3.3
+  },
+  {
+    "index": 52,
+    "patent": "RU2466088C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE00101",
+      "FE02234",
+      "FE00301",
+      "FE02220",
+      "FE02247",
+      "FE02206",
+      "FE00202",
+      "FE02236",
+      "FE00982",
+      "FE00983",
+      "FE00978",
+      "FE00973"
+    ],
+    "seconds": 2.73
+  },
+  {
+    "index": 53,
+    "patent": "RU2467051C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE00839",
+      "FE00637",
+      "FE02231",
+      "FE02248",
+      "FE00505",
+      "FE00312",
+      "FE00512",
+      "FE01747"
+    ],
+    "seconds": 2.3
+  },
+  {
+    "index": 54,
+    "patent": "RU2467869C1",
+    "gold": 1,
+    "hits": 0,
+    "candidates": [
+      "FE02252",
+      "FE01104",
+      "FE00827",
+      "FE02104",
+      "FE01030",
+      "FE01119",
+      "FE00643",
+      "FE00364"
+    ],
+    "seconds": 1.92
+  },
+  {
+    "index": 55,
+    "patent": "RU2468043C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02236",
+      "FE02206",
+      "FE01031",
+      "FE01190",
+      "FE01112",
+      "FE00135",
+      "FE00683",
+      "FE00705"
+    ],
+    "seconds": 2.08
+  },
+  {
+    "index": 56,
+    "patent": "RU2468289C2",
+    "gold": 3,
+    "hits": 3,
+    "candidates": [
+      "FE00103",
+      "FE02224",
+      "FE02238",
+      "FE02223",
+      "FE00196",
+      "FE02202",
+      "FE02225",
+      "FE02206",
+      "FE02226",
+      "FE00314",
+      "FE01002",
+      "FE00064"
+    ],
+    "seconds": 2.45
+  },
+  {
+    "index": 57,
+    "patent": "RU2468342C1",
+    "gold": 1,
+    "hits": 0,
+    "candidates": [
+      "FE00105",
+      "FE00369",
+      "FE00093",
+      "FE00415",
+      "FE02223",
+      "FE01237",
+      "FE00515",
+      "FE00391"
+    ],
+    "seconds": 3.31
+  },
+  {
+    "index": 58,
+    "patent": "RU2470334C2",
+    "gold": 2,
+    "hits": 2,
+    "candidates": [
+      "FE02227",
+      "FE00415",
+      "FE00968",
+      "FE00582",
+      "FE02228",
+      "FE00461",
+      "FE01218",
+      "FE00469"
+    ],
+    "seconds": 2.59
+  },
+  {
+    "index": 59,
+    "patent": "RU2497993C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02237",
+      "FE01093",
+      "FE00666",
+      "FE01532",
+      "FE01112",
+      "FE00575",
+      "FE00999",
+      "FE01069"
+    ],
+    "seconds": 1.42
+  },
+  {
+    "index": 60,
+    "patent": "RU2504006C1",
+    "gold": 0,
+    "hits": 0,
+    "candidates": [
+      "FE02254",
+      "FE02253",
+      "FE00851",
+      "FE02250",
+      "FE01642",
+      "FE00838",
+      "FE02255",
+      "FE02258"
+    ],
+    "seconds": 1.61
+  },
+  {
+    "index": 61,
+    "patent": "RU2514931C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02250",
+      "FE02263",
+      "FE02257",
+      "FE01118",
+      "FE00871",
+      "FE00870",
+      "FE00118",
+      "FE00117"
+    ],
+    "seconds": 3.74
+  },
+  {
+    "index": 62,
+    "patent": "RU2521146C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE00297",
+      "FE00352",
+      "FE01267",
+      "FE00421",
+      "FE00800",
+      "FE00751",
+      "FE00629",
+      "FE00447"
+    ],
+    "seconds": 1.0
+  },
+  {
+    "index": 63,
+    "patent": "RU2522869C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE00050",
+      "FE02259",
+      "FE02250",
+      "FE01283",
+      "FE01284",
+      "FE02206",
+      "FE01237",
+      "FE00406"
+    ],
+    "seconds": 1.61
+  },
+  {
+    "index": 64,
+    "patent": "RU2531292C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE00001",
+      "FE00084",
+      "FE00129",
+      "FE00073",
+      "FE00999",
+      "FE00320",
+      "FE00800",
+      "FE00503"
+    ],
+    "seconds": 2.16
+  },
+  {
+    "index": 65,
+    "patent": "RU2539812C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02252",
+      "FE02250",
+      "FE00190",
+      "FE00118",
+      "FE00117",
+      "FE00116",
+      "FE00666",
+      "FE02236"
+    ],
+    "seconds": 2.47
+  },
+  {
+    "index": 66,
+    "patent": "RU62609U1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02265",
+      "FE00202",
+      "FE00600",
+      "FE00126",
+      "FE00636",
+      "FE00415",
+      "FE00606",
+      "FE00104"
+    ],
+    "seconds": 2.3
+  },
+  {
+    "index": 67,
+    "patent": "SU1523168A1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE00127",
+      "FE02266",
+      "FE00812",
+      "FE01273",
+      "FE01991",
+      "FE01122",
+      "FE02237",
+      "FE00635"
+    ],
+    "seconds": 2.28
+  },
+  {
+    "index": 68,
+    "patent": "SU688509A1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02267",
+      "FE00595",
+      "FE01303",
+      "FE00452",
+      "FE00684",
+      "FE01031",
+      "FE00799",
+      "FE00340"
+    ],
+    "seconds": 0.84
+  },
+  {
+    "index": 69,
+    "patent": "SU777557A1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02207",
+      "FE00159",
+      "FE00205",
+      "FE01118",
+      "FE00928",
+      "FE01244",
+      "FE00045",
+      "FE01457"
+    ],
+    "seconds": 1.45
+  },
+  {
+    "index": 1,
+    "patent": "2028603",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE00153",
+      "FE00017",
+      "FE00439",
+      "FE00012",
+      "FE00899",
+      "FE00897",
+      "FE00692",
+      "FE00693"
+    ],
+    "seconds": 2.11
+  },
+  {
+    "index": 2,
+    "patent": "2031423",
+    "gold": 2,
+    "hits": 2,
+    "candidates": [
+      "FE02240",
+      "FE00004",
+      "FE00050",
+      "FE00051",
+      "FE00094",
+      "FE00196",
+      "FE00463",
+      "FE00381",
+      "FE00390",
+      "FE00522"
+    ],
+    "seconds": 3.94
+  },
+  {
+    "index": 3,
+    "patent": "2050017",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02222",
+      "FE00802",
+      "FE00801",
+      "FE01257",
+      "FE00118",
+      "FE02224",
+      "FE00401",
+      "FE00400"
+    ],
+    "seconds": 1.77
+  },
+  {
+    "index": 4,
+    "patent": "2059110",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE00083",
+      "FE00261",
+      "FE00017",
+      "FE00188",
+      "FE00062",
+      "FE00316",
+      "FE00210",
+      "FE00149"
+    ],
+    "seconds": 3.42
+  },
+  {
+    "index": 5,
+    "patent": "2074417",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02264",
+      "FE02206",
+      "FE00495",
+      "FE00600",
+      "FE00872",
+      "FE00331",
+      "FE02260",
+      "FE00873"
+    ],
+    "seconds": 3.59
+  },
+  {
+    "index": 6,
+    "patent": "2521147",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE00307",
+      "FE00768",
+      "FE01312",
+      "FE01411",
+      "FE00531",
+      "FE00885",
+      "FE01297",
+      "FE00799"
+    ],
+    "seconds": 2.75
+  },
+  {
+    "index": 7,
+    "patent": "RU2018118437A",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE00550",
+      "FE00217",
+      "FE00839",
+      "FE01782",
+      "FE00800",
+      "FE00799",
+      "FE00744",
+      "FE00320"
+    ],
+    "seconds": 4.01
+  },
+  {
+    "index": 8,
+    "patent": "RU2213955C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02262",
+      "FE00915",
+      "FE00643",
+      "FE02255",
+      "FE00959",
+      "FE00320",
+      "FE00800",
+      "FE00799"
+    ],
+    "seconds": 2.5
+  },
+  {
+    "index": 9,
+    "patent": "RU2253169C1",
+    "gold": 3,
+    "hits": 2,
+    "candidates": [
+      "FE00073",
+      "FE00065",
+      "FE00039",
+      "FE02239",
+      "FE01352",
+      "FE00822",
+      "FE00565",
+      "FE01227"
+    ],
+    "seconds": 1.5
+  },
+  {
+    "index": 10,
+    "patent": "RU2256562C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE00459",
+      "FE00196",
+      "FE02250",
+      "FE01237",
+      "FE00515",
+      "FE00839",
+      "FE00375",
+      "FE00415"
+    ],
+    "seconds": 1.89
+  },
+  {
+    "index": 11,
+    "patent": "RU2281600C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02249",
+      "FE00202",
+      "FE02250",
+      "FE00847",
+      "FE00899",
+      "FE01269",
+      "FE01063",
+      "FE00802"
+    ],
+    "seconds": 7.34
+  },
+  {
+    "index": 12,
+    "patent": "RU2284028C2",
+    "gold": 2,
+    "hits": 2,
+    "candidates": [
+      "FE02234",
+      "FE02235",
+      "FE00495",
+      "FE00450",
+      "FE00601",
+      "FE00626",
+      "FE00685",
+      "FE00404"
+    ],
+    "seconds": 8.11
+  },
+  {
+    "index": 13,
+    "patent": "RU2289768C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE00099",
+      "FE00347",
+      "FE01051",
+      "FE01297",
+      "FE00035",
+      "FE00666",
+      "FE00800",
+      "FE00576"
+    ],
+    "seconds": 5.22
+  },
+  {
+    "index": 14,
+    "patent": "RU2324945C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02261",
+      "FE02217",
+      "FE00079",
+      "FE00078",
+      "FE00484",
+      "FE00036",
+      "FE00247",
+      "FE01687"
+    ],
+    "seconds": 3.8
+  },
+  {
+    "index": 15,
+    "patent": "RU2333382C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE00243",
+      "FE00364",
+      "FE00357",
+      "FE02241",
+      "FE01529",
+      "FE00118",
+      "FE00316",
+      "FE00438"
+    ],
+    "seconds": 6.62
+  },
+  {
+    "index": 16,
+    "patent": "RU2347149C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE00179",
+      "FE02268",
+      "FE02252",
+      "FE02251",
+      "FE00118",
+      "FE01272",
+      "FE00117",
+      "FE01981"
+    ],
+    "seconds": 6.99
+  },
+  {
+    "index": 17,
+    "patent": "RU2410757C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02251",
+      "FE02092",
+      "FE01104",
+      "FE01749",
+      "FE01986",
+      "FE01273",
+      "FE00474",
+      "FE01028"
+    ],
+    "seconds": 0.8
+  },
+  {
+    "index": 18,
+    "patent": "RU2420562C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02252",
+      "FE00885",
+      "FE00666",
+      "FE01120",
+      "FE01290",
+      "FE00993",
+      "FE01301",
+      "FE00884"
+    ],
+    "seconds": 2.76
+  },
+  {
+    "index": 19,
+    "patent": "RU2420804C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02257",
+      "FE02255",
+      "FE00847",
+      "FE00772",
+      "FE02253",
+      "FE00945",
+      "FE00856",
+      "FE00880"
+    ],
+    "seconds": 2.8
+  },
+  {
+    "index": 20,
+    "patent": "RU2431196C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02258",
+      "FE00851",
+      "FE00871",
+      "FE00913",
+      "FE02254",
+      "FE00115",
+      "FE00869",
+      "FE00870"
+    ],
+    "seconds": 2.34
+  },
+  {
+    "index": 21,
+    "patent": "RU2439586C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02195",
+      "FE02252",
+      "FE02250",
+      "FE02214",
+      "FE00119",
+      "FE00935",
+      "FE01291",
+      "FE00833"
+    ],
+    "seconds": 2.76
+  },
+  {
+    "index": 22,
+    "patent": "RU2439636C1",
+    "gold": 2,
+    "hits": 2,
+    "candidates": [
+      "FE02196",
+      "FE02197",
+      "FE00026",
+      "FE00139",
+      "FE00355",
+      "FE00446",
+      "FE01165",
+      "FE00414",
+      "FE00682"
+    ],
+    "seconds": 3.22
+  },
+  {
+    "index": 23,
+    "patent": "RU2439637C1",
+    "gold": 4,
+    "hits": 4,
+    "candidates": [
+      "FE02241",
+      "FE02243",
+      "FE02244",
+      "FE00080",
+      "FE02242",
+      "FE00050",
+      "FE00196",
+      "FE00319",
+      "FE00151",
+      "FE00079",
+      "FE00113",
+      "FE01160"
+    ],
+    "seconds": 2.92
+  },
+  {
+    "index": 24,
+    "patent": "RU2439640C2",
+    "gold": 1,
+    "hits": 0,
+    "candidates": [
+      "FE02203",
+      "FE00473",
+      "FE00899",
+      "FE00312",
+      "FE01258",
+      "FE00472",
+      "FE01687",
+      "FE00229"
+    ],
+    "seconds": 2.72
+  },
+  {
+    "index": 25,
+    "patent": "RU2439763C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02199",
+      "FE00415",
+      "FE00915",
+      "FE00334",
+      "FE00872",
+      "FE02209",
+      "FE00403",
+      "FE01165"
+    ],
+    "seconds": 3.61
+  },
+  {
+    "index": 26,
+    "patent": "RU2440084C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02200",
+      "FE02206",
+      "FE00419",
+      "FE00838",
+      "FE00118",
+      "FE00151",
+      "FE00591",
+      "FE00093"
+    ],
+    "seconds": 2.16
+  },
+  {
+    "index": 27,
+    "patent": "RU2441218C1",
+    "gold": 1,
+    "hits": 0,
+    "candidates": [
+      "FE00403",
+      "FE00415",
+      "FE00922",
+      "FE00982",
+      "FE01118",
+      "FE00923",
+      "FE00100",
+      "FE00921"
+    ],
+    "seconds": 2.05
+  },
+  {
+    "index": 28,
+    "patent": "RU2442204C2",
+    "gold": 1,
+    "hits": 0,
+    "candidates": [
+      "FE02264",
+      "FE00591",
+      "FE00944",
+      "FE00945",
+      "FE02224",
+      "FE00873",
+      "FE02205",
+      "FE00415"
+    ],
+    "seconds": 3.11
+  },
+  {
+    "index": 29,
+    "patent": "RU2444059C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02260",
+      "FE01237",
+      "FE00398",
+      "FE02227",
+      "FE00495",
+      "FE00851",
+      "FE00151",
+      "FE00403"
+    ],
+    "seconds": 1.66
+  },
+  {
+    "index": 30,
+    "patent": "RU2444153C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE00103",
+      "FE02203",
+      "FE02223",
+      "FE02212",
+      "FE00398",
+      "FE02231",
+      "FE00515",
+      "FE02226"
+    ],
+    "seconds": 2.0
+  },
+  {
+    "index": 31,
+    "patent": "RU2444725C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02253",
+      "FE00923",
+      "FE00922",
+      "FE01997",
+      "FE00316",
+      "FE01118",
+      "FE02262",
+      "FE01095"
+    ],
+    "seconds": 2.38
+  },
+  {
+    "index": 32,
+    "patent": "RU2445643C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02204",
+      "FE02209",
+      "FE00839",
+      "FE02210",
+      "FE02211",
+      "FE02208",
+      "FE02262",
+      "FE00514",
+      "FE01235"
+    ],
+    "seconds": 4.98
+  },
+  {
+    "index": 33,
+    "patent": "RU2445654C2",
+    "gold": 2,
+    "hits": 1,
+    "candidates": [
+      "FE00103",
+      "FE00391",
+      "FE00332",
+      "FE00838",
+      "FE00522",
+      "FE01258",
+      "FE00094",
+      "FE00333"
+    ],
+    "seconds": 3.48
+  },
+  {
+    "index": 34,
+    "patent": "RU2446476C2",
+    "gold": 2,
+    "hits": 1,
+    "candidates": [
+      "FE00515",
+      "FE00522",
+      "FE00027",
+      "FE02205",
+      "FE02218",
+      "FE00229",
+      "FE00100",
+      "FE00421"
+    ],
+    "seconds": 2.24
+  },
+  {
+    "index": 35,
+    "patent": "RU2449212C2",
+    "gold": 2,
+    "hits": 2,
+    "candidates": [
+      "FE02206",
+      "FE02207",
+      "FE02202",
+      "FE00076",
+      "FE02224",
+      "FE02226",
+      "FE00119",
+      "FE00945"
+    ],
+    "seconds": 3.06
+  },
+  {
+    "index": 36,
+    "patent": "RU2450399C2",
+    "gold": 4,
+    "hits": 4,
+    "candidates": [
+      "FE00839",
+      "FE02210",
+      "FE02211",
+      "FE02208",
+      "FE02209",
+      "FE02262",
+      "FE00415",
+      "FE00514"
+    ],
+    "seconds": 2.55
+  },
+  {
+    "index": 37,
+    "patent": "RU2451409C2",
+    "gold": 2,
+    "hits": 2,
+    "candidates": [
+      "FE02254",
+      "FE02255",
+      "FE02257",
+      "FE01118",
+      "FE02253",
+      "FE00634",
+      "FE02258",
+      "FE02259"
+    ],
+    "seconds": 2.25
+  },
+  {
+    "index": 38,
+    "patent": "RU2451941C1",
+    "gold": 2,
+    "hits": 1,
+    "candidates": [
+      "FE00050",
+      "FE00093",
+      "FE00196",
+      "FE01159",
+      "FE02239",
+      "FE00415",
+      "FE00463",
+      "FE00840"
+    ],
+    "seconds": 4.08
+  },
+  {
+    "index": 39,
+    "patent": "RU2451959C2",
+    "gold": 2,
+    "hits": 2,
+    "candidates": [
+      "FE02213",
+      "FE00051",
+      "FE02203",
+      "FE00632",
+      "FE00408",
+      "FE01257",
+      "FE02212",
+      "FE00225"
+    ],
+    "seconds": 3.11
+  },
+  {
+    "index": 40,
+    "patent": "RU2451978C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02252",
+      "FE02214",
+      "FE00935",
+      "FE00869",
+      "FE00796",
+      "FE00853",
+      "FE02226",
+      "FE01281"
+    ],
+    "seconds": 4.01
+  },
+  {
+    "index": 41,
+    "patent": "RU2453511C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02215",
+      "FE00930",
+      "FE00838",
+      "FE00892",
+      "FE00668",
+      "FE00839",
+      "FE00968",
+      "FE00840"
+    ],
+    "seconds": 1.94
+  },
+  {
+    "index": 42,
+    "patent": "RU2453866C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02216",
+      "FE00415",
+      "FE00369",
+      "FE00727",
+      "FE01237",
+      "FE00968",
+      "FE02226",
+      "FE02204"
+    ],
+    "seconds": 2.67
+  },
+  {
+    "index": 43,
+    "patent": "RU2459710C2",
+    "gold": 4,
+    "hits": 3,
+    "candidates": [
+      "FE02231",
+      "FE02232",
+      "FE02233",
+      "FE00139",
+      "FE00398",
+      "FE00151",
+      "FE00863",
+      "FE00751"
+    ],
+    "seconds": 3.22
+  },
+  {
+    "index": 44,
+    "patent": "RU2460038C2",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02217",
+      "FE00522",
+      "FE00729",
+      "FE01118",
+      "FE00186",
+      "FE00839",
+      "FE00840",
+      "FE00659"
+    ],
+    "seconds": 1.53
+  },
+  {
+    "index": 45,
+    "patent": "RU2460060C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02229",
+      "FE00012",
+      "FE00202",
+      "FE00418",
+      "FE00399",
+      "FE00930",
+      "FE00404",
+      "FE02208"
+    ],
+    "seconds": 1.7
+  },
+  {
+    "index": 46,
+    "patent": "RU2460102C1",
+    "gold": 2,
+    "hits": 2,
+    "candidates": [
+      "FE00944",
+      "FE02218",
+      "FE00945",
+      "FE02228",
+      "FE02230",
+      "FE02111",
+      "FE00946",
+      "FE02203"
+    ],
+    "seconds": 3.14
+  },
+  {
+    "index": 47,
+    "patent": "RU2463730C2",
+    "gold": 2,
+    "hits": 1,
+    "candidates": [
+      "FE02219",
+      "FE02223",
+      "FE02231",
+      "FE02224",
+      "FE00234",
+      "FE00398",
+      "FE00229",
+      "FE00851",
+      "FE00419"
+    ],
+    "seconds": 2.44
+  },
+  {
+    "index": 48,
+    "patent": "RU2464555C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE01352",
+      "FE00084",
+      "FE00014",
+      "FE00050",
+      "FE00080",
+      "FE01284",
+      "FE00001",
+      "FE02239",
+      "FE00782"
+    ],
+    "seconds": 3.51
+  },
+  {
+    "index": 49,
+    "patent": "RU2465623C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02222",
+      "FE02252",
+      "FE02214",
+      "FE02221",
+      "FE00935",
+      "FE01236",
+      "FE00415",
+      "FE02204"
+    ],
+    "seconds": 3.19
+  },
+  {
+    "index": 50,
+    "patent": "RU2465716C1",
+    "gold": 1,
+    "hits": 1,
+    "candidates": [
+      "FE02256",
+      "FE00637",
+      "FE02257",
+      "FE01642",
+      "FE02255",
+      "FE02236",
+      "FE00801",
+      "FE00900"
+    ],
+    "seconds": 4.38
+  }
+]

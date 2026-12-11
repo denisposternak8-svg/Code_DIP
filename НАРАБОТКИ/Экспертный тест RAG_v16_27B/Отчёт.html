@@ -1,0 +1,378 @@
+<!doctype html><meta charset=utf-8><title>v16 · 27B</title><style>body{font:16px system-ui;margin:3em}pre{white-space:pre-wrap}</style><h1>Bonsai 2 27B · v16</h1><p>Остановлен по запросу пользователя. Сохранено 2 из 3 патентов.</p><h2>RU2445654C2</h2><p>Эксперты — Двойное лучепреломление, Полное (внутреннее) отражение</p><details open><summary>Результат и запрос</summary><pre>{
+  &quot;patent&quot;: &quot;RU2445654C2&quot;,
+  &quot;request&quot;: {
+    &quot;model&quot;: &quot;bonsai-2-27b&quot;,
+    &quot;temperature&quot;: 0,
+    &quot;seed&quot;: 42,
+    &quot;max_tokens&quot;: 900,
+    &quot;chat_template_kwargs&quot;: {
+      &quot;enable_thinking&quot;: false
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;system&quot;,
+        &quot;content&quot;: &quot;Разбери только текст патента. Карточки справочника содержат гипотезы и могут все оказаться посторонними.\nЗафиксируй отдельно каждое прямо названное физическое явление или описанный физический механизм. Для названия, воздействия, объекта и изменения скопируй короткие непрерывные фразы из указанных предложений. Сохрани направление изменения и условия, если они существенны. Для отсутствующего поля верни пустую строку. Одного явного названия достаточно для упоминания. Для безымянного механизма нужны воздействие, объект, изменение и причинная связь. Разрешены соседние предложения одной группы. Программные операции и перечни деталей пропусти.\nОпредели контекст: применение в предлагаемом решении, известный аналог или неясно. Выбирай ID только при совпадении явного названия или отличительного механизма карточки. При неопределенности оставь ID и основание пустыми, даже если механизм извлечён. В каждом поле используй короткую фразу до 90 символов, без целых предложений. Упоминание имени допускает пустые поля механизма. Не повторяй одну находку. Название карточки и дословная цитата могут иметь разные падежи. Если ничего не найдено, верни пустой список.&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;{\&quot;paragraphs\&quot;: {\&quot;11.1\&quot;: [1], \&quot;12.1\&quot;: [2], \&quot;24.1\&quot;: [3]}, \&quot;sentences\&quot;: {\&quot;1\&quot;: \&quot;Для решения поставленной задачи предлагается поляризационная призма, которая, как и прототип, изготовлена из нескольких кристаллов исландского шпата, срезанных под углом, обеспечивающим полное внутреннее отражение обыкновенного луча от линии склеивания и склеенная клеем, показатель преломления которого меньше показателя преломления для обыкновенного луча.\&quot;, \&quot;2\&quot;: \&quot;В отличие от прототипа призма склеена из трех кристаллов исландского шпата, оптические оси которых параллельны входной грани призмы, при этом средний кристалл в главном сечении имеет форму ромба, противоположные грани которого параллельны между собой, а угол между гранями кристалла, обеспечивающий полное внутреннее отражение обыкновенного луча, больше, чем ,\&quot;, \&quot;3\&quot;: \&quot;Предлагаемая поляризационная призма склеена из трех кристаллов 1, 2 и 3 исландского шпата, оптические оси 4 которых параллельны входной грани призмы, при этом средний кристалл 2 в главном сечении имеет форму ромба, противоположные грани которого параллельны между собой, угол α между гранями кристалла, обеспечивающий полное внутреннее отражение обыкновенного луча, больше, чем ,\&quot;}, \&quot;cards\&quot;: {\&quot;103\&quot;: {\&quot;name\&quot;: \&quot;Полное внутреннее отражение\&quot;, \&quot;definition\&quot;: \&quot;Вид отражения электромагнитных волн, при котором вся энергия волн, падающая на границу раздела двух прозрачных сред из среды с большим показателем преломления, полностью отражается обратно в эту среду.Имеет место, когда угол па дения равен или превосходит некоторый предельный (критичес кий) угол.\&quot;}, \&quot;522\&quot;: {\&quot;name\&quot;: \&quot;Индуцированное двойное лучепреломление в нематических жид ких кристаллах\&quot;, \&quot;definition\&quot;: \&quot;В результате действия монохроматического лазерного из лучения на нематический жидкий кристалл наблюдается явление двойного лучепреломления - раздвоение падающего луча на два разделенных поляризованных луча света, обыкновенный и нео быкновенный.Разность фазовых скоростей этих лучей зависит от интенсивности падающего излучения и угла падения.\&quot;}, \&quot;859\&quot;: {\&quot;name\&quot;: \&quot;Явление оптического гистерезиса при отражении света награнице с нелинейной средой\&quot;, \&quot;definition\&quot;: \&quot;При отражении света на границе раздела с нелинейной сре-Н дой в определенном интервале углов падения для любых фикси-Н рованных угла падения и интенсивности падающего света могутН реализоваться не один, а два различных режима отраженияН (прохождения) с разными коэффициентами отражения, обуслов-Н ленные неоднозначностью показателя преломления отражающейН среды из-за влияния дейс\&quot;}, \&quot;94\&quot;: {\&quot;name\&quot;: \&quot;Линейный дихроизм\&quot;, \&quot;definition\&quot;: \&quot;Падающий на оптически анизотропный кристалл луч света разделяется внутри кристалла на два луча (обыкновенный и необыкновенный), распространяющиеся с разными скоростями и в различных направлениях.Эти лучи при прохождении через кристалл поглощаются по-разному.Коэффициент поглощения для обыкновенного луча, как правило, больше, чем для необыкно венного.Интенсивности обоих лучей убы\&quot;}, \&quot;453\&quot;: {\&quot;name\&quot;: \&quot;Дисперсия индуцированного двойного лучепреломления в сегне тоэлектриках\&quot;, \&quot;definition\&quot;: \&quot;Haложение внешнего электрического поля индуцирует поля ризацию кристалла, зависящую от величины поля; при этом возникает двулучепреломление.Разность показателей преломле ния обыкновенного и необыкновенного лучей уменьшается с ро стом длины волны ЭМИ.\&quot;}, \&quot;1015\&quot;: {\&quot;name\&quot;: \&quot;Фотолюминесценция алмаза\&quot;, \&quot;definition\&quot;: \&quot;Кристаллы алмаза могут иметь дефекты: примесные основные ( А, В1, С), примесные дополнительные (В2, N3, S2, H3, H4 и др.) и собственные (GR1, ND1, 3H, Д и др,). Основные примесные дефекты не люминесцируют, а А и С-дефекты \\\&quot;тушат\\\&quot; люминесценцию, но все примесные дефекты связаны с центрами люминесценции. Определенное сочетание центров фотолюминесценции с примесными дефектами позв\&quot;}}}&quot;
+      }
+    ],
+    &quot;response_format&quot;: {
+      &quot;type&quot;: &quot;json_schema&quot;,
+      &quot;json_schema&quot;: {
+        &quot;name&quot;: &quot;findings&quot;,
+        &quot;schema&quot;: {
+          &quot;type&quot;: &quot;object&quot;,
+          &quot;properties&quot;: {
+            &quot;findings&quot;: {
+              &quot;type&quot;: &quot;array&quot;,
+              &quot;items&quot;: {
+                &quot;type&quot;: &quot;object&quot;,
+                &quot;properties&quot;: {
+                  &quot;name&quot;: {
+                    &quot;type&quot;: &quot;string&quot;,
+                    &quot;maxLength&quot;: 90
+                  },
+                  &quot;input&quot;: {
+                    &quot;type&quot;: &quot;string&quot;,
+                    &quot;maxLength&quot;: 90
+                  },
+                  &quot;object&quot;: {
+                    &quot;type&quot;: &quot;string&quot;,
+                    &quot;maxLength&quot;: 90
+                  },
+                  &quot;change&quot;: {
+                    &quot;type&quot;: &quot;string&quot;,
+                    &quot;maxLength&quot;: 90
+                  },
+                  &quot;sentences&quot;: {
+                    &quot;type&quot;: &quot;array&quot;,
+                    &quot;items&quot;: {
+                      &quot;type&quot;: &quot;integer&quot;
+                    },
+                    &quot;minItems&quot;: 1,
+                    &quot;maxItems&quot;: 3
+                  },
+                  &quot;context&quot;: {
+                    &quot;type&quot;: &quot;string&quot;,
+                    &quot;enum&quot;: [
+                      &quot;применение&quot;,
+                      &quot;аналог&quot;,
+                      &quot;неясно&quot;
+                    ]
+                  },
+                  &quot;id&quot;: {
+                    &quot;type&quot;: &quot;string&quot;,
+                    &quot;enum&quot;: [
+                      &quot;&quot;,
+                      &quot;103&quot;,
+                      &quot;522&quot;,
+                      &quot;859&quot;,
+                      &quot;94&quot;,
+                      &quot;453&quot;,
+                      &quot;1015&quot;
+                    ]
+                  }
+                },
+                &quot;required&quot;: [
+                  &quot;name&quot;,
+                  &quot;input&quot;,
+                  &quot;object&quot;,
+                  &quot;change&quot;,
+                  &quot;sentences&quot;,
+                  &quot;context&quot;,
+                  &quot;id&quot;
+                ],
+                &quot;additionalProperties&quot;: false
+              },
+              &quot;maxItems&quot;: 5
+            }
+          },
+          &quot;required&quot;: [
+            &quot;findings&quot;
+          ],
+          &quot;additionalProperties&quot;: false
+        }
+      }
+    }
+  },
+  &quot;search_seconds&quot;: 0.88,
+  &quot;raw&quot;: {
+    &quot;choices&quot;: [
+      {
+        &quot;finish_reason&quot;: &quot;stop&quot;,
+        &quot;index&quot;: 0,
+        &quot;message&quot;: {
+          &quot;role&quot;: &quot;assistant&quot;,
+          &quot;content&quot;: &quot;{\&quot;findings\&quot;: [{\&quot;name\&quot;: \&quot;Полное внутреннее отражение\&quot;, \&quot;input\&quot;: \&quot;полное внутреннее отражение обыкновенного луча\&quot;, \&quot;object\&quot;: \&quot;обыкновенного луча\&quot;, \&quot;change\&quot;: \&quot;\&quot;, \&quot;sentences\&quot;: [1, 2, 3], \&quot;context\&quot;: \&quot;применение\&quot;, \&quot;id\&quot;: \&quot;103\&quot;}, {\&quot;name\&quot;: \&quot;двойное лучепреломление\&quot;, \&quot;input\&quot;: \&quot;двойное лучепреломление\&quot;, \&quot;object\&quot;: \&quot;луча\&quot;, \&quot;change\&quot;: \&quot;раздвоение падающего луча на два разделенных поляризованных луча\&quot;, \&quot;sentences\&quot;: [2, 3], \&quot;context\&quot;: \&quot;неясно\&quot;, \&quot;id\&quot;: \&quot;\&quot;}]}&quot;
+        }
+      }
+    ],
+    &quot;created&quot;: 1796714614,
+    &quot;model&quot;: &quot;bonsai-2-27b&quot;,
+    &quot;system_fingerprint&quot;: &quot;b10787-73bfe6cc4&quot;,
+    &quot;object&quot;: &quot;chat.completion&quot;,
+    &quot;usage&quot;: {
+      &quot;completion_tokens&quot;: 162,
+      &quot;prompt_tokens&quot;: 1378,
+      &quot;total_tokens&quot;: 1540,
+      &quot;prompt_tokens_details&quot;: {
+        &quot;cached_tokens&quot;: 0
+      }
+    },
+    &quot;id&quot;: &quot;chatcmpl-8T3l7aqQPS3C1IHrB071hTEGRJ9WmKXQ&quot;,
+    &quot;timings&quot;: {
+      &quot;cache_n&quot;: 0,
+      &quot;prompt_n&quot;: 1378,
+      &quot;prompt_ms&quot;: 340322.687,
+      &quot;prompt_per_token_ms&quot;: 246.96856821480404,
+      &quot;prompt_per_second&quot;: 4.049098260675169,
+      &quot;predicted_n&quot;: 162,
+      &quot;predicted_ms&quot;: 44937.68,
+      &quot;predicted_per_token_ms&quot;: 279.11602484472047,
+      &quot;predicted_per_second&quot;: 3.5827394738669196
+    }
+  },
+  &quot;results&quot;: [
+    {
+      &quot;evidence&quot;: {
+        &quot;1&quot;: &quot;Для решения поставленной задачи предлагается поляризационная призма, которая, как и прототип, изготовлена из нескольких кристаллов исландского шпата, срезанных под углом, обеспечивающим полное внутреннее отражение обыкновенного луча от линии склеивания и склеенная клеем, показатель преломления которого меньше показателя преломления для обыкновенного луча.&quot;
+      },
+      &quot;fields&quot;: {
+        &quot;name&quot;: {
+          &quot;sentence&quot;: 1,
+          &quot;quote&quot;: &quot;полное внутреннее отражение&quot;
+        },
+        &quot;input&quot;: {
+          &quot;sentence&quot;: 1,
+          &quot;quote&quot;: &quot;полное внутреннее отражение обыкновенного луча&quot;
+        },
+        &quot;object&quot;: {
+          &quot;sentence&quot;: 1,
+          &quot;quote&quot;: &quot;обыкновенного луча&quot;
+        }
+      },
+      &quot;context&quot;: &quot;применение&quot;,
+      &quot;model_id&quot;: &quot;103&quot;,
+      &quot;status&quot;: &quot;упоминание&quot;,
+      &quot;proposed_id&quot;: &quot;103&quot;,
+      &quot;id_source&quot;: &quot;название в тексте&quot;
+    },
+    {
+      &quot;evidence&quot;: {
+        &quot;2&quot;: &quot;В отличие от прототипа призма склеена из трех кристаллов исландского шпата, оптические оси которых параллельны входной грани призмы, при этом средний кристалл в главном сечении имеет форму ромба, противоположные грани которого параллельны между собой, а угол между гранями кристалла, обеспечивающий полное внутреннее отражение обыкновенного луча, больше, чем ,&quot;
+      },
+      &quot;fields&quot;: {
+        &quot;object&quot;: {
+          &quot;sentence&quot;: 2,
+          &quot;quote&quot;: &quot;луча&quot;
+        }
+      },
+      &quot;context&quot;: &quot;неясно&quot;,
+      &quot;model_id&quot;: &quot;&quot;,
+      &quot;status&quot;: &quot;отклонено&quot;,
+      &quot;reason&quot;: &quot;Нет подтверждённого названия или текстовых признаков физического изменения&quot;
+    }
+  ],
+  &quot;response_seconds&quot;: 385.33,
+  &quot;total_seconds&quot;: 386.2
+}</pre></details><h2>RU2253169C1</h2><p>Эксперты — Эффект Мейснера, Теплоотведение, Экранирование переменных магнитных полей</p><details open><summary>Результат и запрос</summary><pre>{
+  &quot;patent&quot;: &quot;RU2253169C1&quot;,
+  &quot;request&quot;: {
+    &quot;model&quot;: &quot;bonsai-2-27b&quot;,
+    &quot;temperature&quot;: 0,
+    &quot;seed&quot;: 42,
+    &quot;max_tokens&quot;: 900,
+    &quot;chat_template_kwargs&quot;: {
+      &quot;enable_thinking&quot;: false
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;system&quot;,
+        &quot;content&quot;: &quot;Разбери только текст патента. Карточки справочника содержат гипотезы и могут все оказаться посторонними.\nЗафиксируй отдельно каждое прямо названное физическое явление или описанный физический механизм. Для названия, воздействия, объекта и изменения скопируй короткие непрерывные фразы из указанных предложений. Сохрани направление изменения и условия, если они существенны. Для отсутствующего поля верни пустую строку. Одного явного названия достаточно для упоминания. Для безымянного механизма нужны воздействие, объект, изменение и причинная связь. Разрешены соседние предложения одной группы. Программные операции и перечни деталей пропусти.\nОпредели контекст: применение в предлагаемом решении, известный аналог или неясно. Выбирай ID только при совпадении явного названия или отличительного механизма карточки. При неопределенности оставь ID и основание пустыми, даже если механизм извлечён. В каждом поле используй короткую фразу до 90 символов, без целых предложений. Упоминание имени допускает пустые поля механизма. Не повторяй одну находку. Название карточки и дословная цитата могут иметь разные падежи. Если ничего не найдено, верни пустой список.&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;{\&quot;paragraphs\&quot;: {\&quot;2.1\&quot;: [1, 2], \&quot;3.1\&quot;: [3, 4, 5], \&quot;6.1\&quot;: [6], \&quot;7.1\&quot;: [7], \&quot;8.1\&quot;: [8, 9], \&quot;13.1\&quot;: [10], \&quot;20.1\&quot;: [11, 12, 13], \&quot;30.1\&quot;: [14], \&quot;31.1\&quot;: [15], \&quot;32.1\&quot;: [16]}, \&quot;sentences\&quot;: {\&quot;1\&quot;: \&quot;Известны сверхпроводниковые магнитные экраны, представляющие собой полые фигуры (цилиндры, сферы, стаканы), использующие эффект Мейснера - выталкивание магнитного поля из сверхпроводника [1].\&quot;, \&quot;2\&quot;: \&quot;Поскольку экраны имеют сложную форму, их изготовление часто связано с технологическими трудностями.\&quot;, \&quot;3\&quot;: \&quot;Наиболее близким техническим решением является известный сверхпроводниковый экран магнитного поля, он содержит чередующиеся плоские сверхпроводниковые и проводниковые шайбы, собранные в цилиндр.\&quot;, \&quot;4\&quot;: \&quot;Первые обеспечивают вытеснение магнитного поля вследствие эффекта Мейснера, вторые обеспечивают теплоотвод, жесткость цилиндра и экранирование переменных полей вследствие индуктивного наведения в них электродвижущей силы и создания экранирующего магнитного поля [2].\&quot;, \&quot;5\&quot;: \&quot;Такой экран может быть собран с учетом размеров экранируемого объекта.\&quot;, \&quot;6\&quot;: \&quot;где μ 0 - магнитная постоянная;\&quot;, \&quot;7\&quot;: \&quot;d - толщина экрана;\&quot;, \&quot;8\&quot;: \&quot;В m - индукция экранируемого магнитною поля.\&quot;, \&quot;9\&quot;: \&quot;В случае нарушения условия (1), экранируемое магнитное поле может оказаться больше критического поля для данной шайбы, и сверхпроводимость разрушится, шайба перестанет экранировать, поле проникнет в экран.\&quot;, \&quot;10\&quot;: \&quot;- исключение необходимости ориентации оси экрана параллельно полю вследствие исключения поперечных сквозных зазоров между сверхпроводниковыми шайбами;\&quot;, \&quot;11\&quot;: \&quot;Составной магнитный ВТСП экран состоит из элементов 1, представляющих собой ВТСП фигурные шайбы 2 и кольцевые проводниковые прокладки 3, выполненные нанесением проводящего серебросодержащего клея.\&quot;, \&quot;12\&quot;: \&quot;Постоянное магнитное поле выталкивается из сверхпроводниковой шайбы (эффект Мейснера), экранируя внутренний объем.\&quot;, \&quot;13\&quot;: \&quot;Поскольку форма шайб такова, что они частично находят друг на друга, не оставляя сквозных перпендикулярных оси зазоров, экран защищает не только от параллельною, но и от перпендикулярного оси поля.\&quot;, \&quot;14\&quot;: \&quot;1.\&quot;, \&quot;15\&quot;: \&quot;2.\&quot;, \&quot;16\&quot;: \&quot;3.\&quot;}, \&quot;cards\&quot;: {\&quot;73\&quot;: {\&quot;name\&quot;: \&quot;Эффект Мейснера\&quot;, \&quot;definition\&quot;: \&quot;При переходе сверхпроводника из нормального состояния в сверхпроводящее с понижением температуры происходит выте снение магнитного поля из толщи проводника за исключением тонкого слоя порядка 10**-4 см вблизи поверхности.Внешнее магнитное поле экранируется диамагнитными токами, возника ющими в тонком поверхностном слое сверхпроводника.\&quot;}, \&quot;842\&quot;: {\&quot;name\&quot;: \&quot;Hамагничивание полупроводников под действием переменногоэлектрического поля\&quot;, \&quot;definition\&quot;: \&quot;Под действием переменного электрического поля неоднород-Н ная полупроводниковая структура, находящаяся в квазистати-Н ческом магнитном поле, приобретает переменную намагничен-Н ность. Это обусловлено захватом магнитного потока квазиста-Н тического магнитного поля плазмой свободных носителей заря-Н да, колеблющейся под действием переменного электрическогоН поля. Экспериментальны\&quot;}, \&quot;919\&quot;: {\&quot;name\&quot;: \&quot;Фотодеформационный эффект\&quot;, \&quot;definition\&quot;: \&quot;При облучении твердого тела светом с различной длинойН волны, в твердом теле возникают деформации удлинения, ано-Н мально отличающиеся при одной и той же температуре ( фотоде-Н формационный эффект ). При этом меньшей длине волны излу-Н чения ( область ультрафиолетового излучения ) соответствуетН удлинение, значительно меньшее, чем удлинение, возникающее вН твердом теле при облу\&quot;}, \&quot;39\&quot;: {\&quot;name\&quot;: \&quot;Срыв сверхпроводимости магнитным полем\&quot;, \&quot;definition\&quot;: \&quot;При увеличении индукции внешнего магнитного поля до некоторого критического значения, сверхпроводящее состояние разрушается. Критическое значение магнитной индукции зависит от температуры образца.\&quot;}, \&quot;924\&quot;: {\&quot;name\&quot;: \&quot;Очистка материалов на основе явления светоиндуцированногодрейфа частиц в полупроводниках\&quot;, \&quot;definition\&quot;: \&quot;Экспериментально исследовано явление светоиндуцированного дрейфа (СИД) электронов, поглощающих примесей и дефектов в полупроводниках А(2)В(6) - смещение частиц в поле мощного лазерного излучения. Установлено, что СИД поглощающих примесей вызывает увеличение их концентрации в приповерхностном слое кристаллов, что может быть использовано в технологии очистки полупроводников. Посл\&quot;}, \&quot;72\&quot;: {\&quot;name\&quot;: \&quot;Действие магнитного поля на контур с током\&quot;, \&quot;definition\&quot;: \&quot;Магнитное поле оказывает ориентирующее действие на проводя щий контур с током. При пропускании постоянного тока через рамку (контур) она поворачивается под действием сил Ампера так, что ее плоскость располагается перпендикулярно векто ру магнитной индукции В и из конца вектора В ток в рамке виден идущим против часовой стрелки. Вращающий момент, дей ствующий на рамку с током в о\&quot;}}}&quot;
+      }
+    ],
+    &quot;response_format&quot;: {
+      &quot;type&quot;: &quot;json_schema&quot;,
+      &quot;json_schema&quot;: {
+        &quot;name&quot;: &quot;findings&quot;,
+        &quot;schema&quot;: {
+          &quot;type&quot;: &quot;object&quot;,
+          &quot;properties&quot;: {
+            &quot;findings&quot;: {
+              &quot;type&quot;: &quot;array&quot;,
+              &quot;items&quot;: {
+                &quot;type&quot;: &quot;object&quot;,
+                &quot;properties&quot;: {
+                  &quot;name&quot;: {
+                    &quot;type&quot;: &quot;string&quot;,
+                    &quot;maxLength&quot;: 90
+                  },
+                  &quot;input&quot;: {
+                    &quot;type&quot;: &quot;string&quot;,
+                    &quot;maxLength&quot;: 90
+                  },
+                  &quot;object&quot;: {
+                    &quot;type&quot;: &quot;string&quot;,
+                    &quot;maxLength&quot;: 90
+                  },
+                  &quot;change&quot;: {
+                    &quot;type&quot;: &quot;string&quot;,
+                    &quot;maxLength&quot;: 90
+                  },
+                  &quot;sentences&quot;: {
+                    &quot;type&quot;: &quot;array&quot;,
+                    &quot;items&quot;: {
+                      &quot;type&quot;: &quot;integer&quot;
+                    },
+                    &quot;minItems&quot;: 1,
+                    &quot;maxItems&quot;: 3
+                  },
+                  &quot;context&quot;: {
+                    &quot;type&quot;: &quot;string&quot;,
+                    &quot;enum&quot;: [
+                      &quot;применение&quot;,
+                      &quot;аналог&quot;,
+                      &quot;неясно&quot;
+                    ]
+                  },
+                  &quot;id&quot;: {
+                    &quot;type&quot;: &quot;string&quot;,
+                    &quot;enum&quot;: [
+                      &quot;&quot;,
+                      &quot;73&quot;,
+                      &quot;842&quot;,
+                      &quot;919&quot;,
+                      &quot;39&quot;,
+                      &quot;924&quot;,
+                      &quot;72&quot;
+                    ]
+                  }
+                },
+                &quot;required&quot;: [
+                  &quot;name&quot;,
+                  &quot;input&quot;,
+                  &quot;object&quot;,
+                  &quot;change&quot;,
+                  &quot;sentences&quot;,
+                  &quot;context&quot;,
+                  &quot;id&quot;
+                ],
+                &quot;additionalProperties&quot;: false
+              },
+              &quot;maxItems&quot;: 5
+            }
+          },
+          &quot;required&quot;: [
+            &quot;findings&quot;
+          ],
+          &quot;additionalProperties&quot;: false
+        }
+      }
+    }
+  },
+  &quot;search_seconds&quot;: 0.77,
+  &quot;raw&quot;: {
+    &quot;choices&quot;: [
+      {
+        &quot;finish_reason&quot;: &quot;stop&quot;,
+        &quot;index&quot;: 0,
+        &quot;message&quot;: {
+          &quot;role&quot;: &quot;assistant&quot;,
+          &quot;content&quot;: &quot;{\&quot;findings\&quot;: [{\&quot;name\&quot;: \&quot;эффект Мейснера\&quot;, \&quot;input\&quot;: \&quot;выталкивание магнитного поля из сверхпроводника\&quot;, \&quot;object\&quot;: \&quot;магнитное поле\&quot;, \&quot;change\&quot;: \&quot;выталкивание из сверхпроводника\&quot;, \&quot;sentences\&quot;: [1, 4, 12], \&quot;context\&quot;: \&quot;применение\&quot;, \&quot;id\&quot;: \&quot;73\&quot;}, {\&quot;name\&quot;: \&quot;индуктивное наведение\&quot;, \&quot;input\&quot;: \&quot;индуктивное наведение в них электродвижущей силы\&quot;, \&quot;object\&quot;: \&quot;проводниковые шайбы\&quot;, \&quot;change\&quot;: \&quot;создание экранирующего магнитного поля\&quot;, \&quot;sentences\&quot;: [4], \&quot;context\&quot;: \&quot;применение\&quot;, \&quot;id\&quot;: \&quot;\&quot;}, {\&quot;name\&quot;: \&quot;разрушение сверхпроводимости\&quot;, \&quot;input\&quot;: \&quot;сверхпроводимость разрушится\&quot;, \&quot;object\&quot;: \&quot;сверхпроводимость шайбы\&quot;, \&quot;change\&quot;: \&quot;разрушение при превышении критического поля\&quot;, \&quot;sentences\&quot;: [9], \&quot;context\&quot;: \&quot;применение\&quot;, \&quot;id\&quot;: \&quot;39\&quot;}]}&quot;
+        }
+      }
+    ],
+    &quot;created&quot;: 1796715030,
+    &quot;model&quot;: &quot;bonsai-2-27b&quot;,
+    &quot;system_fingerprint&quot;: &quot;b10787-73bfe6cc4&quot;,
+    &quot;object&quot;: &quot;chat.completion&quot;,
+    &quot;usage&quot;: {
+      &quot;completion_tokens&quot;: 247,
+      &quot;prompt_tokens&quot;: 1664,
+      &quot;total_tokens&quot;: 1911,
+      &quot;prompt_tokens_details&quot;: {
+        &quot;cached_tokens&quot;: 283
+      }
+    },
+    &quot;id&quot;: &quot;chatcmpl-NOzp8r5rgyPNjeW7wRyU9pG37je3A9iq&quot;,
+    &quot;timings&quot;: {
+      &quot;cache_n&quot;: 283,
+      &quot;prompt_n&quot;: 1381,
+      &quot;prompt_ms&quot;: 345365.369,
+      &quot;prompt_per_token_ms&quot;: 250.08354018826938,
+      &quot;prompt_per_second&quot;: 3.9986638034921214,
+      &quot;predicted_n&quot;: 247,
+      &quot;predicted_ms&quot;: 69754.651,
+      &quot;predicted_per_token_ms&quot;: 283.5554918699187,
+      &quot;predicted_per_second&quot;: 3.5266465600981936
+    }
+  },
+  &quot;results&quot;: [
+    {
+      &quot;evidence&quot;: {
+        &quot;1&quot;: &quot;Известны сверхпроводниковые магнитные экраны, представляющие собой полые фигуры (цилиндры, сферы, стаканы), использующие эффект Мейснера - выталкивание магнитного поля из сверхпроводника [1].&quot;
+      },
+      &quot;fields&quot;: {
+        &quot;name&quot;: {
+          &quot;sentence&quot;: 1,
+          &quot;quote&quot;: &quot;эффект Мейснера&quot;
+        },
+        &quot;input&quot;: {
+          &quot;sentence&quot;: 1,
+          &quot;quote&quot;: &quot;выталкивание магнитного поля из сверхпроводника&quot;
+        }
+      },
+      &quot;context&quot;: &quot;аналог&quot;,
+      &quot;model_id&quot;: &quot;73&quot;,
+      &quot;status&quot;: &quot;упоминание&quot;,
+      &quot;proposed_id&quot;: &quot;73&quot;,
+      &quot;id_source&quot;: &quot;название в тексте&quot;
+    },
+    {
+      &quot;evidence&quot;: {
+        &quot;4&quot;: &quot;Первые обеспечивают вытеснение магнитного поля вследствие эффекта Мейснера, вторые обеспечивают теплоотвод, жесткость цилиндра и экранирование переменных полей вследствие индуктивного наведения в них электродвижущей силы и создания экранирующего магнитного поля [2].&quot;
+      },
+      &quot;fields&quot;: {
+        &quot;name&quot;: {
+          &quot;sentence&quot;: 4,
+          &quot;quote&quot;: &quot;индуктивного наведения&quot;
+        },
+        &quot;change&quot;: {
+          &quot;sentence&quot;: 4,
+          &quot;quote&quot;: &quot;создания экранирующего магнитного поля&quot;
+        },
+        &quot;basis&quot;: {
+          &quot;sentence&quot;: 4,
+          &quot;quote&quot;: &quot;создания экранирующего магнитного поля&quot;
+        }
+      },
+      &quot;context&quot;: &quot;применение&quot;,
+      &quot;model_id&quot;: &quot;&quot;,
+      &quot;status&quot;: &quot;отклонено&quot;,
+      &quot;reason&quot;: &quot;Нет подтверждённого названия или текстовых признаков физического изменения&quot;
+    },
+    {
+      &quot;evidence&quot;: {
+        &quot;9&quot;: &quot;В случае нарушения условия (1), экранируемое магнитное поле может оказаться больше критического поля для данной шайбы, и сверхпроводимость разрушится, шайба перестанет экранировать, поле проникнет в экран.&quot;
+      },
+      &quot;fields&quot;: {
+        &quot;input&quot;: {
+          &quot;sentence&quot;: 9,
+          &quot;quote&quot;: &quot;сверхпроводимость разрушится&quot;
+        }
+      },
+      &quot;context&quot;: &quot;применение&quot;,
+      &quot;model_id&quot;: &quot;39&quot;,
+      &quot;status&quot;: &quot;отклонено&quot;,
+      &quot;reason&quot;: &quot;Нет подтверждённого названия или текстовых признаков физического изменения&quot;
+    }
+  ],
+  &quot;response_seconds&quot;: 415.39,
+  &quot;total_seconds&quot;: 416.16
+}</pre></details><h2>RU2521146C1</h2><p>Эксперты — Эффект Пельтье</p>

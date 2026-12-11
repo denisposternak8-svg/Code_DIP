@@ -1,0 +1,2033 @@
+{
+  "counts": {
+    "raw_findings": 218,
+    "id_in_feature_blank": 54,
+    "empty_id": 63,
+    "resolved_by_name": 54,
+    "gold": 94,
+    "original_matches": 41,
+    "original_found": 73,
+    "retrieved": 83,
+    "raw_id_matches": 51,
+    "name_matches": 74,
+    "recovered_matches": 60,
+    "recovered_found": 100,
+    "new_gold": 19,
+    "lost_gold": 0
+  },
+  "reasons": [
+    {
+      "status": "отклонено",
+      "reason": "Нет дословного названия или конкретного признака в указанных предложениях",
+      "count": 93
+    },
+    {
+      "status": "название подтверждено текстом",
+      "reason": null,
+      "count": 70
+    },
+    {
+      "status": "требует смысловой проверки",
+      "reason": "Однословное название, физический контекст требует проверки",
+      "count": 3
+    }
+  ],
+  "time": {
+    "total": 993.93,
+    "mean": 14.404782608695651,
+    "median": 13.91,
+    "model": 714.261,
+    "search": 279.489
+  },
+  "rows": [
+    {
+      "patent": "2028603",
+      "gold": [
+        "FE00439"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE00439"
+      ],
+      "model_names": [
+        "FE00439"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE00439"
+      ],
+      "repaired_added": [
+        "FE00439"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE00439",
+          "Электрокапиллярный эффект",
+          "FE00439"
+        ],
+        [
+          "",
+          "FE00017",
+          "Гидростатическое давление",
+          "FE00017"
+        ],
+        [
+          "",
+          "FE00012",
+          "Адсорбция",
+          "FE00012"
+        ],
+        [
+          "",
+          "FE00153",
+          "Двойной электрический слой",
+          "FE00153"
+        ]
+      ],
+      "seconds": 37.72
+    },
+    {
+      "patent": "2031423",
+      "gold": [
+        "FE00004",
+        "FE02240"
+      ],
+      "v21_matches": [
+        "FE00004",
+        "FE02240"
+      ],
+      "in_candidates": [
+        "FE00004",
+        "FE02240"
+      ],
+      "model_names": [
+        "FE00004",
+        "FE02240"
+      ],
+      "raw_id_matches": [
+        "FE00004",
+        "FE02240"
+      ],
+      "repaired_matches": [
+        "FE00004",
+        "FE02240"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 21.45
+    },
+    {
+      "patent": "2050017",
+      "gold": [
+        "FE02222"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02222"
+      ],
+      "model_names": [
+        "FE02222"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE02222"
+      ],
+      "repaired_added": [
+        "FE02222"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02222",
+          "Оптическая мультивибрация",
+          "FE02222"
+        ],
+        [
+          "",
+          "FE02224",
+          "Смешивание света",
+          "FE02224"
+        ]
+      ],
+      "seconds": 11.12
+    },
+    {
+      "patent": "2059110",
+      "gold": [
+        "FE00083"
+      ],
+      "v21_matches": [
+        "FE00083"
+      ],
+      "in_candidates": [
+        "FE00083"
+      ],
+      "model_names": [
+        "FE00083"
+      ],
+      "raw_id_matches": [
+        "FE00083"
+      ],
+      "repaired_matches": [
+        "FE00083"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 16.97
+    },
+    {
+      "patent": "2074417",
+      "gold": [
+        "FE02264"
+      ],
+      "v21_matches": [
+        "FE02264"
+      ],
+      "in_candidates": [
+        "FE02264"
+      ],
+      "model_names": [
+        "FE02264"
+      ],
+      "raw_id_matches": [
+        "FE02264"
+      ],
+      "repaired_matches": [
+        "FE02264"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 16.5
+    },
+    {
+      "patent": "2521147",
+      "gold": [
+        "FE00307"
+      ],
+      "v21_matches": [
+        "FE00307"
+      ],
+      "in_candidates": [
+        "FE00307"
+      ],
+      "model_names": [
+        "FE00307"
+      ],
+      "raw_id_matches": [
+        "FE00307"
+      ],
+      "repaired_matches": [
+        "FE00307"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 10.91
+    },
+    {
+      "patent": "RU2018118437A",
+      "gold": [
+        "FE00550"
+      ],
+      "v21_matches": [
+        "FE00550"
+      ],
+      "in_candidates": [
+        "FE00550"
+      ],
+      "model_names": [
+        "FE00550"
+      ],
+      "raw_id_matches": [
+        "FE00550"
+      ],
+      "repaired_matches": [
+        "FE00550"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 29.64
+    },
+    {
+      "patent": "RU2213955C2",
+      "gold": [
+        "FE02262"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02262"
+      ],
+      "model_names": [
+        "FE02262"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE02262"
+      ],
+      "repaired_added": [
+        "FE02262"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02262",
+          "Определение реологических характеристик",
+          "FE02262"
+        ],
+        [
+          "",
+          "FE02262",
+          "Определение реологических характеристик",
+          "FE02262"
+        ],
+        [
+          "",
+          "FE02262",
+          "Определение реологических характеристик",
+          "FE02262"
+        ]
+      ],
+      "seconds": 13.47
+    },
+    {
+      "patent": "RU2253169C1",
+      "gold": [
+        "FE00073",
+        "FE02238",
+        "FE02239"
+      ],
+      "v21_matches": [
+        "FE00073"
+      ],
+      "in_candidates": [
+        "FE00073",
+        "FE02239"
+      ],
+      "model_names": [
+        "FE00073",
+        "FE02239"
+      ],
+      "raw_id_matches": [
+        "FE00073",
+        "FE02239"
+      ],
+      "repaired_matches": [
+        "FE00073"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 11.33
+    },
+    {
+      "patent": "RU2256562C2",
+      "gold": [
+        "FE00459"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE00459"
+      ],
+      "model_names": [
+        "FE00459"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE00459"
+      ],
+      "repaired_added": [
+        "FE00459"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE00459",
+          "Термокапиллярное движение",
+          "FE00459"
+        ],
+        [
+          "",
+          "FE00196",
+          "Отражение света (зеркальное)",
+          "FE00196"
+        ],
+        [
+          "",
+          "FE02250",
+          "Инерция",
+          "FE02250"
+        ]
+      ],
+      "seconds": 10.36
+    },
+    {
+      "patent": "RU2281600C1",
+      "gold": [
+        "FE02249"
+      ],
+      "v21_matches": [
+        "FE02249"
+      ],
+      "in_candidates": [
+        "FE02249"
+      ],
+      "model_names": [
+        "FE02249"
+      ],
+      "raw_id_matches": [
+        "FE02249"
+      ],
+      "repaired_matches": [
+        "FE02249"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 20.11
+    },
+    {
+      "patent": "RU2284028C2",
+      "gold": [
+        "FE02234",
+        "FE02235"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02234",
+        "FE02235"
+      ],
+      "model_names": [
+        "FE02234",
+        "FE02235"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE02234",
+        "FE02235"
+      ],
+      "repaired_added": [
+        "FE02234",
+        "FE02235"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02234",
+          "Эффект Комптона",
+          "FE02234"
+        ],
+        [
+          "",
+          "FE02235",
+          "Фотоэлектрическое поглощение фотона",
+          "FE02235"
+        ]
+      ],
+      "seconds": 18.06
+    },
+    {
+      "patent": "RU2289768C2",
+      "gold": [
+        "FE00099"
+      ],
+      "v21_matches": [
+        "FE00099"
+      ],
+      "in_candidates": [
+        "FE00099"
+      ],
+      "model_names": [
+        "FE00099"
+      ],
+      "raw_id_matches": [
+        "FE00099"
+      ],
+      "repaired_matches": [
+        "FE00099"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 14.81
+    },
+    {
+      "patent": "RU2324945C2",
+      "gold": [
+        "FE02261"
+      ],
+      "v21_matches": [
+        "FE02261"
+      ],
+      "in_candidates": [
+        "FE02261"
+      ],
+      "model_names": [
+        "FE02261"
+      ],
+      "raw_id_matches": [
+        "FE02261"
+      ],
+      "repaired_matches": [
+        "FE02261"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 11.34
+    },
+    {
+      "patent": "RU2333382C1",
+      "gold": [
+        "FE00243"
+      ],
+      "v21_matches": [
+        "FE00243"
+      ],
+      "in_candidates": [
+        "FE00243"
+      ],
+      "model_names": [
+        "FE00243"
+      ],
+      "raw_id_matches": [
+        "FE00243"
+      ],
+      "repaired_matches": [
+        "FE00243"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 15.31
+    },
+    {
+      "patent": "RU2347149C2",
+      "gold": [
+        "FE02268"
+      ],
+      "v21_matches": [
+        "FE02268"
+      ],
+      "in_candidates": [
+        "FE02268"
+      ],
+      "model_names": [
+        "FE02268"
+      ],
+      "raw_id_matches": [
+        "FE02268"
+      ],
+      "repaired_matches": [
+        "FE02268"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 26.8
+    },
+    {
+      "patent": "RU2410757C1",
+      "gold": [
+        "FE02251"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02251"
+      ],
+      "model_names": [
+        "FE02251"
+      ],
+      "raw_id_matches": [
+        "FE02251"
+      ],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 7.67
+    },
+    {
+      "patent": "RU2420562C1",
+      "gold": [
+        "FE02252"
+      ],
+      "v21_matches": [
+        "FE02252"
+      ],
+      "in_candidates": [
+        "FE02252"
+      ],
+      "model_names": [
+        "FE02252"
+      ],
+      "raw_id_matches": [
+        "FE02252"
+      ],
+      "repaired_matches": [
+        "FE02252"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 11.59
+    },
+    {
+      "patent": "RU2420804C1",
+      "gold": [
+        "FE02257"
+      ],
+      "v21_matches": [
+        "FE02257"
+      ],
+      "in_candidates": [
+        "FE02257"
+      ],
+      "model_names": [
+        "FE02257"
+      ],
+      "raw_id_matches": [
+        "FE02257"
+      ],
+      "repaired_matches": [
+        "FE02257"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 11.62
+    },
+    {
+      "patent": "RU2431196C1",
+      "gold": [
+        "FE02258"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02258"
+      ],
+      "model_names": [
+        "FE02258"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE02258"
+      ],
+      "repaired_added": [
+        "FE02258"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02258",
+          "Нейросетевое вычисление уровня яркости",
+          "FE02258"
+        ],
+        [
+          "",
+          "FE02258",
+          "Нейросетевое вычисление уровня яркости",
+          "FE02258"
+        ]
+      ],
+      "seconds": 11.47
+    },
+    {
+      "patent": "RU2439586C1",
+      "gold": [
+        "FE02195"
+      ],
+      "v21_matches": [
+        "FE02195"
+      ],
+      "in_candidates": [
+        "FE02195"
+      ],
+      "model_names": [
+        "FE02195"
+      ],
+      "raw_id_matches": [
+        "FE02195"
+      ],
+      "repaired_matches": [
+        "FE02195"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 14.69
+    },
+    {
+      "patent": "RU2439636C1",
+      "gold": [
+        "FE02196",
+        "FE02197"
+      ],
+      "v21_matches": [
+        "FE02196",
+        "FE02197"
+      ],
+      "in_candidates": [
+        "FE02196",
+        "FE02197"
+      ],
+      "model_names": [
+        "FE02196",
+        "FE02197"
+      ],
+      "raw_id_matches": [
+        "FE02196",
+        "FE02197"
+      ],
+      "repaired_matches": [
+        "FE02196",
+        "FE02197"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 19.89
+    },
+    {
+      "patent": "RU2439637C1",
+      "gold": [
+        "FE02241",
+        "FE02242",
+        "FE02243",
+        "FE02244"
+      ],
+      "v21_matches": [
+        "FE02241",
+        "FE02242",
+        "FE02243",
+        "FE02244"
+      ],
+      "in_candidates": [
+        "FE02241",
+        "FE02242",
+        "FE02243",
+        "FE02244"
+      ],
+      "model_names": [
+        "FE02241",
+        "FE02242",
+        "FE02243",
+        "FE02244"
+      ],
+      "raw_id_matches": [
+        "FE02241",
+        "FE02242",
+        "FE02243",
+        "FE02244"
+      ],
+      "repaired_matches": [
+        "FE02241",
+        "FE02242",
+        "FE02243",
+        "FE02244"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 20.92
+    },
+    {
+      "patent": "RU2439640C2",
+      "gold": [
+        "FE02198"
+      ],
+      "v21_matches": [],
+      "in_candidates": [],
+      "model_names": [],
+      "raw_id_matches": [],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 11.78
+    },
+    {
+      "patent": "RU2439763C1",
+      "gold": [
+        "FE02199"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02199"
+      ],
+      "model_names": [],
+      "raw_id_matches": [],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 17.09
+    },
+    {
+      "patent": "RU2440084C2",
+      "gold": [
+        "FE02200"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02200"
+      ],
+      "model_names": [],
+      "raw_id_matches": [],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02206",
+          "Освещение",
+          "FE02206"
+        ]
+      ],
+      "seconds": 12.91
+    },
+    {
+      "patent": "RU2441218C1",
+      "gold": [
+        "FE02201"
+      ],
+      "v21_matches": [],
+      "in_candidates": [],
+      "model_names": [],
+      "raw_id_matches": [],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE00100",
+          "Рассеяние света мелкими частицами",
+          "FE00100"
+        ]
+      ],
+      "seconds": 11.92
+    },
+    {
+      "patent": "RU2442204C2",
+      "gold": [
+        "FE02202"
+      ],
+      "v21_matches": [],
+      "in_candidates": [],
+      "model_names": [],
+      "raw_id_matches": [],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE00944",
+          "Оптическое самопереключение однонаправленных распределенно-связанных волн (ОРСВ)",
+          "FE00944"
+        ],
+        [
+          "",
+          "FE02264",
+          "Оптическая взаимосвязь",
+          "FE02264"
+        ],
+        [
+          "",
+          "FE02224",
+          "Смешивание света",
+          "FE02224"
+        ]
+      ],
+      "seconds": 14.38
+    },
+    {
+      "patent": "RU2444059C2",
+      "gold": [
+        "FE02260"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02260"
+      ],
+      "model_names": [
+        "FE02260"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE02260"
+      ],
+      "repaired_added": [
+        "FE02260"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02260",
+          "Оптоэлектронное распознавание образов",
+          "FE02260"
+        ]
+      ],
+      "seconds": 10.25
+    },
+    {
+      "patent": "RU2444153C2",
+      "gold": [
+        "FE02203"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02203"
+      ],
+      "model_names": [
+        "FE02203"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE02203"
+      ],
+      "repaired_added": [
+        "FE02203"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02223",
+          "Коллимация света",
+          "FE02223"
+        ],
+        [
+          "",
+          "FE02203",
+          "Электрооптические явления в жидких кристаллах",
+          "FE02203"
+        ],
+        [
+          "",
+          "FE02223",
+          "Коллимация света",
+          "FE02223"
+        ]
+      ],
+      "seconds": 13.06
+    },
+    {
+      "patent": "RU2444725C2",
+      "gold": [
+        "FE02253"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02253"
+      ],
+      "model_names": [
+        "FE02253"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02253",
+          "Бесконтактное косвенное измерение нейросетью",
+          "FE02253"
+        ]
+      ],
+      "seconds": 11.92
+    },
+    {
+      "patent": "RU2445643C2",
+      "gold": [
+        "FE02204"
+      ],
+      "v21_matches": [
+        "FE02204"
+      ],
+      "in_candidates": [
+        "FE02204"
+      ],
+      "model_names": [
+        "FE02204"
+      ],
+      "raw_id_matches": [
+        "FE02204"
+      ],
+      "repaired_matches": [
+        "FE02204"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 16.91
+    },
+    {
+      "patent": "RU2445654C2",
+      "gold": [
+        "FE00093",
+        "FE00103"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE00103"
+      ],
+      "model_names": [
+        "FE00103"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE00103"
+      ],
+      "repaired_added": [
+        "FE00103"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE00103",
+          "Полное внутреннее отражение",
+          "FE00103"
+        ],
+        [
+          "",
+          "FE00103",
+          "Полное внутреннее отражение",
+          "FE00103"
+        ],
+        [
+          "",
+          "FE00103",
+          "Полное внутреннее отражение",
+          "FE00103"
+        ]
+      ],
+      "seconds": 10.03
+    },
+    {
+      "patent": "RU2446476C2",
+      "gold": [
+        "FE00103",
+        "FE02205"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02205"
+      ],
+      "model_names": [
+        "FE02205"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02205",
+          "Оптоволоконное обнаружение проникновения",
+          "FE02205"
+        ],
+        [
+          "",
+          "FE02218",
+          "Акустооптический эффект",
+          "FE02218"
+        ],
+        [
+          "",
+          "FE00027",
+          "Молекулярное рассеяние света в чистом веществе",
+          "FE00027"
+        ]
+      ],
+      "seconds": 13.56
+    },
+    {
+      "patent": "RU2449212C2",
+      "gold": [
+        "FE02206",
+        "FE02207"
+      ],
+      "v21_matches": [
+        "FE02206",
+        "FE02207"
+      ],
+      "in_candidates": [
+        "FE02206",
+        "FE02207"
+      ],
+      "model_names": [
+        "FE02206",
+        "FE02207"
+      ],
+      "raw_id_matches": [
+        "FE02206",
+        "FE02207"
+      ],
+      "repaired_matches": [
+        "FE02206",
+        "FE02207"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 14.86
+    },
+    {
+      "patent": "RU2450399C2",
+      "gold": [
+        "FE02208",
+        "FE02209",
+        "FE02210",
+        "FE02211"
+      ],
+      "v21_matches": [
+        "FE02210"
+      ],
+      "in_candidates": [
+        "FE02208",
+        "FE02209",
+        "FE02210",
+        "FE02211"
+      ],
+      "model_names": [
+        "FE02210"
+      ],
+      "raw_id_matches": [
+        "FE02210"
+      ],
+      "repaired_matches": [
+        "FE02210"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 18.31
+    },
+    {
+      "patent": "RU2451409C2",
+      "gold": [
+        "FE02254",
+        "FE02255"
+      ],
+      "v21_matches": [
+        "FE02254",
+        "FE02255"
+      ],
+      "in_candidates": [
+        "FE02254",
+        "FE02255"
+      ],
+      "model_names": [
+        "FE02254",
+        "FE02255"
+      ],
+      "raw_id_matches": [
+        "FE02254",
+        "FE02255"
+      ],
+      "repaired_matches": [
+        "FE02254",
+        "FE02255"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 18.47
+    },
+    {
+      "patent": "RU2451941C1",
+      "gold": [
+        "FE00050",
+        "FE00292"
+      ],
+      "v21_matches": [
+        "FE00050"
+      ],
+      "in_candidates": [
+        "FE00050"
+      ],
+      "model_names": [
+        "FE00050"
+      ],
+      "raw_id_matches": [
+        "FE00050"
+      ],
+      "repaired_matches": [
+        "FE00050"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 16.34
+    },
+    {
+      "patent": "RU2451959C2",
+      "gold": [
+        "FE02212",
+        "FE02213"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02212",
+        "FE02213"
+      ],
+      "model_names": [
+        "FE02212",
+        "FE02213"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE02213"
+      ],
+      "repaired_added": [
+        "FE02213"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02213",
+          "Дрейф рабочей точки электрооптического модулятора",
+          "FE02213"
+        ],
+        [
+          "",
+          "FE02212",
+          "Экранирование управляющего электрического поля",
+          "FE02212"
+        ],
+        [
+          "",
+          "FE02213",
+          "Дрейф рабочей точки электрооптического модулятора",
+          "FE02213"
+        ],
+        [
+          "",
+          "FE02212",
+          "Экранирование управляющего электрического поля",
+          "FE02212"
+        ],
+        [
+          "",
+          "FE00051",
+          "Поглощение света",
+          "FE00051"
+        ]
+      ],
+      "seconds": 16.58
+    },
+    {
+      "patent": "RU2451978C1",
+      "gold": [
+        "FE02214"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02214"
+      ],
+      "model_names": [
+        "FE02214"
+      ],
+      "raw_id_matches": [
+        "FE02214"
+      ],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 15.94
+    },
+    {
+      "patent": "RU2453511C1",
+      "gold": [
+        "FE02215"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02215"
+      ],
+      "model_names": [
+        "FE02215"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE02215"
+      ],
+      "repaired_added": [
+        "FE02215"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02215",
+          "Электрически обусловленная миграция ионов",
+          "FE02215"
+        ],
+        [
+          "",
+          "FE02215",
+          "Электрически обусловленная миграция ионов",
+          "FE02215"
+        ]
+      ],
+      "seconds": 12.62
+    },
+    {
+      "patent": "RU2453866C2",
+      "gold": [
+        "FE02216"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02216"
+      ],
+      "model_names": [
+        "FE02216"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE02216"
+      ],
+      "repaired_added": [
+        "FE02216"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02216",
+          "Оптическая задержка",
+          "FE02216"
+        ]
+      ],
+      "seconds": 11.91
+    },
+    {
+      "patent": "RU2459710C2",
+      "gold": [
+        "FE02230",
+        "FE02231",
+        "FE02232",
+        "FE02233"
+      ],
+      "v21_matches": [
+        "FE02231",
+        "FE02232"
+      ],
+      "in_candidates": [
+        "FE02231",
+        "FE02232",
+        "FE02233"
+      ],
+      "model_names": [
+        "FE02231",
+        "FE02232"
+      ],
+      "raw_id_matches": [
+        "FE02231",
+        "FE02232"
+      ],
+      "repaired_matches": [
+        "FE02231",
+        "FE02232"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 22.05
+    },
+    {
+      "patent": "RU2460038C2",
+      "gold": [
+        "FE02217"
+      ],
+      "v21_matches": [
+        "FE02217"
+      ],
+      "in_candidates": [
+        "FE02217"
+      ],
+      "model_names": [
+        "FE02217"
+      ],
+      "raw_id_matches": [
+        "FE02217"
+      ],
+      "repaired_matches": [
+        "FE02217"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 9.47
+    },
+    {
+      "patent": "RU2460060C1",
+      "gold": [
+        "FE02229"
+      ],
+      "v21_matches": [
+        "FE02229"
+      ],
+      "in_candidates": [
+        "FE02229"
+      ],
+      "model_names": [
+        "FE02229"
+      ],
+      "raw_id_matches": [
+        "FE02229"
+      ],
+      "repaired_matches": [
+        "FE02229"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 14.3
+    },
+    {
+      "patent": "RU2460102C1",
+      "gold": [
+        "FE00944",
+        "FE02218"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE00944",
+        "FE02218"
+      ],
+      "model_names": [
+        "FE00944",
+        "FE02218"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE00944",
+        "FE02218"
+      ],
+      "repaired_added": [
+        "FE00944",
+        "FE02218"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE00944",
+          "Оптическое самопереключение однонаправленных распределенно-связанных волн (ОРСВ)",
+          "FE00944"
+        ],
+        [
+          "",
+          "FE02218",
+          "Акустооптический эффект",
+          "FE02218"
+        ]
+      ],
+      "seconds": 13.91
+    },
+    {
+      "patent": "RU2463730C2",
+      "gold": [
+        "FE02219",
+        "FE02220"
+      ],
+      "v21_matches": [
+        "FE02219"
+      ],
+      "in_candidates": [
+        "FE02219"
+      ],
+      "model_names": [
+        "FE02219"
+      ],
+      "raw_id_matches": [
+        "FE02219"
+      ],
+      "repaired_matches": [
+        "FE02219"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 17.58
+    },
+    {
+      "patent": "RU2464555C1",
+      "gold": [
+        "FE00084"
+      ],
+      "v21_matches": [
+        "FE00084"
+      ],
+      "in_candidates": [
+        "FE00084"
+      ],
+      "model_names": [
+        "FE00084"
+      ],
+      "raw_id_matches": [
+        "FE00084"
+      ],
+      "repaired_matches": [
+        "FE00084"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 20.31
+    },
+    {
+      "patent": "RU2465623C1",
+      "gold": [
+        "FE02221"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02221"
+      ],
+      "model_names": [
+        "FE02221"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02214",
+          "Перемещение нанотрубки под действием сил",
+          "FE02214"
+        ],
+        [
+          "",
+          "FE02222",
+          "Оптическая мультивибрация",
+          "FE02222"
+        ],
+        [
+          "",
+          "FE02252",
+          "Трение",
+          "FE02252"
+        ],
+        [
+          "",
+          "FE02221",
+          "Оптическая наногенерация",
+          "FE02221"
+        ]
+      ],
+      "seconds": 14.62
+    },
+    {
+      "patent": "RU2465716C1",
+      "gold": [
+        "FE02256"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02256"
+      ],
+      "model_names": [
+        "FE02256"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE02256"
+      ],
+      "repaired_added": [
+        "FE02256"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02256",
+          "Возбуждение синхронного генератора",
+          "FE02256"
+        ]
+      ],
+      "seconds": 15.26
+    },
+    {
+      "patent": "RU2465730C1",
+      "gold": [
+        "FE02245",
+        "FE02246"
+      ],
+      "v21_matches": [
+        "FE02245",
+        "FE02246"
+      ],
+      "in_candidates": [
+        "FE02245",
+        "FE02246"
+      ],
+      "model_names": [
+        "FE02245",
+        "FE02246"
+      ],
+      "raw_id_matches": [
+        "FE02245",
+        "FE02246"
+      ],
+      "repaired_matches": [
+        "FE02245",
+        "FE02246"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 18.06
+    },
+    {
+      "patent": "RU2466088C2",
+      "gold": [
+        "FE02247"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02247"
+      ],
+      "model_names": [
+        "FE02247"
+      ],
+      "raw_id_matches": [
+        "FE02247"
+      ],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 15.66
+    },
+    {
+      "patent": "RU2467051C2",
+      "gold": [
+        "FE02248"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02248"
+      ],
+      "model_names": [
+        "FE02248"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE02248"
+      ],
+      "repaired_added": [
+        "FE02248"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02248",
+          "Нефелоксетический эффект",
+          "FE02248"
+        ]
+      ],
+      "seconds": 9.31
+    },
+    {
+      "patent": "RU2467869C1",
+      "gold": [
+        "FE00119"
+      ],
+      "v21_matches": [],
+      "in_candidates": [],
+      "model_names": [],
+      "raw_id_matches": [],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 7.52
+    },
+    {
+      "patent": "RU2468043C2",
+      "gold": [
+        "FE02236"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02236"
+      ],
+      "model_names": [
+        "FE02236"
+      ],
+      "raw_id_matches": [
+        "FE02236"
+      ],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 10.66
+    },
+    {
+      "patent": "RU2468289C2",
+      "gold": [
+        "FE02223",
+        "FE02224",
+        "FE02225"
+      ],
+      "v21_matches": [
+        "FE02223",
+        "FE02224",
+        "FE02225"
+      ],
+      "in_candidates": [
+        "FE02223",
+        "FE02224",
+        "FE02225"
+      ],
+      "model_names": [
+        "FE02223",
+        "FE02224",
+        "FE02225"
+      ],
+      "raw_id_matches": [
+        "FE02223",
+        "FE02224",
+        "FE02225"
+      ],
+      "repaired_matches": [
+        "FE02223",
+        "FE02224",
+        "FE02225"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 15.56
+    },
+    {
+      "patent": "RU2468342C1",
+      "gold": [
+        "FE02226"
+      ],
+      "v21_matches": [],
+      "in_candidates": [],
+      "model_names": [],
+      "raw_id_matches": [],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE02223",
+          "Коллимация света",
+          "FE02223"
+        ]
+      ],
+      "seconds": 10.62
+    },
+    {
+      "patent": "RU2470334C2",
+      "gold": [
+        "FE02227",
+        "FE02228"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02227",
+        "FE02228"
+      ],
+      "model_names": [
+        "FE02227",
+        "FE02228"
+      ],
+      "raw_id_matches": [
+        "FE02227",
+        "FE02228"
+      ],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 11.74
+    },
+    {
+      "patent": "RU2497993C2",
+      "gold": [
+        "FE02237"
+      ],
+      "v21_matches": [
+        "FE02237"
+      ],
+      "in_candidates": [
+        "FE02237"
+      ],
+      "model_names": [
+        "FE02237"
+      ],
+      "raw_id_matches": [
+        "FE02237"
+      ],
+      "repaired_matches": [
+        "FE02237"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 14.2
+    },
+    {
+      "patent": "RU2504006C1",
+      "gold": [],
+      "v21_matches": [],
+      "in_candidates": [],
+      "model_names": [],
+      "raw_id_matches": [],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 7.59
+    },
+    {
+      "patent": "RU2514931C1",
+      "gold": [
+        "FE02263"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02263"
+      ],
+      "model_names": [
+        "FE02263"
+      ],
+      "raw_id_matches": [
+        "FE02263"
+      ],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 13.91
+    },
+    {
+      "patent": "RU2521146C1",
+      "gold": [
+        "FE00297"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE00297"
+      ],
+      "model_names": [
+        "FE00297"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE00297"
+      ],
+      "repaired_added": [
+        "FE00297"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE00297",
+          "Эффект Пельтье",
+          "FE00297"
+        ]
+      ],
+      "seconds": 7.47
+    },
+    {
+      "patent": "RU2522869C2",
+      "gold": [
+        "FE02259"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02259"
+      ],
+      "model_names": [],
+      "raw_id_matches": [],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 8.06
+    },
+    {
+      "patent": "RU2531292C2",
+      "gold": [
+        "FE00001"
+      ],
+      "v21_matches": [
+        "FE00001"
+      ],
+      "in_candidates": [
+        "FE00001"
+      ],
+      "model_names": [
+        "FE00001"
+      ],
+      "raw_id_matches": [
+        "FE00001"
+      ],
+      "repaired_matches": [
+        "FE00001"
+      ],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 14.55
+    },
+    {
+      "patent": "RU2539812C1",
+      "gold": [
+        "FE02250"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02250"
+      ],
+      "model_names": [],
+      "raw_id_matches": [],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 11.73
+    },
+    {
+      "patent": "RU62609U1",
+      "gold": [
+        "FE02265"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02265"
+      ],
+      "model_names": [],
+      "raw_id_matches": [],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE00606",
+          "Эффект рекомбинационного излучения в полупроводниках",
+          "FE00606"
+        ],
+        [
+          "",
+          "FE00202",
+          "Резонанс",
+          "FE00202"
+        ]
+      ],
+      "seconds": 9.42
+    },
+    {
+      "patent": "SU1523168A1",
+      "gold": [
+        "FE02266"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02266"
+      ],
+      "model_names": [
+        "FE02266"
+      ],
+      "raw_id_matches": [],
+      "repaired_matches": [
+        "FE02266"
+      ],
+      "repaired_added": [
+        "FE02266"
+      ],
+      "repaired_removed": [],
+      "changed": [
+        [
+          "",
+          "FE00127",
+          "Центробежная сила",
+          "FE00127"
+        ],
+        [
+          "",
+          "FE02266",
+          "Автофобность при смачивании",
+          "FE02266"
+        ]
+      ],
+      "seconds": 11.36
+    },
+    {
+      "patent": "SU688509A1",
+      "gold": [
+        "FE02267"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE02267"
+      ],
+      "model_names": [
+        "FE02267"
+      ],
+      "raw_id_matches": [
+        "FE02267"
+      ],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 6.94
+    },
+    {
+      "patent": "SU777557A1",
+      "gold": [
+        "FE00205"
+      ],
+      "v21_matches": [],
+      "in_candidates": [
+        "FE00205"
+      ],
+      "model_names": [
+        "FE00205"
+      ],
+      "raw_id_matches": [
+        "FE00205"
+      ],
+      "repaired_matches": [],
+      "repaired_added": [],
+      "repaired_removed": [],
+      "changed": [],
+      "seconds": 9.48
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "version": "unified-evidence-gated-v09",
+  "model": "C:\\Users\\rpden\\OneDrive\\Desktop\\Диплом\\НАРАБОТКИ\\Локальный ИИ\\Модели\\Ternary-Bonsai-2-9B-PQ2_0.gguf",
+  "model_sha256": "7a89ab48f5038c704480f60781f9b8d4035351f5f6beb7d11fad80001fde23f9",
+  "llama_server": "C:\\Users\\rpden\\OneDrive\\Desktop\\Диплом\\НАРАБОТКИ\\Локальный ИИ\\llama-cpu\\llama-server.exe",
+  "server_sha256": "8bd5eacae5a7f95b47ee677e6fc18c6bcf05b6ac053354e32c55c0bdda8019be",
+  "code_sha256": {
+    "core.py": "d8e286ccf92a1da7be1f38b2f989b0071647eed86f02ef0ac2ef6eaadc043d53",
+    "facts.py": "1251bea4f4d87f33aa6974a56168fce0be36485e88e09de43781b2195a1ffa34",
+    "lexical.py": "e7e1ec0dd61d5da04c91622a9cefc7504d79557a933bc22033051266f9416edc",
+    "numbered.py": "b121ff12d6919873651a7a5e58ffff1269aedc3ce97adb803221958bdb47feec",
+    "reporting.py": "7f60fb6d3bf7a52f66b98187037f2c81c78896de1fbaffc7060b98b768c1f4a6",
+    "retrieval.py": "35c84996d072aa83d6b2982e8b49ebb4779dd236b8ebfce32785c44cede14604",
+    "run.py": "2fce59fb467dedaedeec029369a979b3bf6d1718de05fb25dd2f0e504eadeb56",
+    "strict_match.py": "3ea94ff161c329caacf992537b12b39966bffc324b6a432dc9bacaf1f578d111",
+    "test_pipeline.py": "345e7d24d9485ead1ddf17ac298c90ce2e002ceeff5e63170b3956dcb41c2a9e",
+    "test_reporting.py": "ba1ec68292dff4ddba6b4356a2f9684e96c2530417f5d0290ac9b1c8772689dd",
+    "thesaurus.py": "0911c50f96153b77cbb4a315069088fb3b000675526a0372b13b06e985f1350c",
+    "unified.py": "fdfcbfe121005b95b6c595a574ac14266a37ed25abcd99b5e5ec22549736454c"
+  },
+  "manifest_sha256": "bf3163ebf026cd17cb1871b63067ce06d1bb1976ba56b585a799e717a848d088",
+  "cards_sha256": "7a97b58019789964c9db210d877ab6b5654432e4783793cdc1503f403fbccd5f",
+  "thesaurus": {
+    "version": "thesaurus-integrated-v01",
+    "alias_version": "curated-terminology-v01",
+    "nodes": 549,
+    "parent_edges": 548,
+    "allowed_child_edges": 1056,
+    "roots": [
+      "ROOT"
+    ],
+    "xml_sha256": "21119457dba38394fc76b32f6dde8506eed279b5b8136e1442095eb505dc71a0",
+    "links_sha256": "3891471e461be06b243174dd472f80f11f8ebc8326346b1c1e25d5c966c7615c",
+    "xml_file": "C:\\Users\\rpden\\OneDrive\\Desktop\\Диплом\\БД\\Материалы руководителя\\2026-11-09\\Thes (1).xml",
+    "links_file": "C:\\Users\\rpden\\OneDrive\\Desktop\\Диплом\\БД\\Исходные базы и выгрузки\\sofi_ThesChild.json",
+    "curated_aliases": 41,
+    "matching": "full_lemmas_and_explicit_aliases; no automatic sibling expansion",
+    "warnings": [
+      "Единицы исходного тезауруса сохраняются как написаны; они могут содержать ошибки. Проверка размерностей использует отдельные правила.",
+      "Связи ThesChild задают допустимые вложенные признаки и не считаются синонимами или связями равенства."
+    ]
+  },
+  "context": 8192,
+  "threads": 6,
+  "gpu_layers": 0,
+  "temperature": 0,
+  "seed": 42,
+  "candidates_per_fragment": 3,
+  "mechanism_fragments_per_patent": 2,
+  "fact_windows_per_patent": 0,
+  "fact_policy": "unified with mechanism, up to six facts per selected fragment; no additional windows",
+  "note": "Same 50 windows as v04/v08. Mechanism+facts in one response; program evidence gate; at most one match call per window. Context outside these windows is not analysed. No independent gold labels, no training."
+}

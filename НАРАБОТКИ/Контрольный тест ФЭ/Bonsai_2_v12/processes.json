@@ -1,0 +1,22 @@
+{
+  "runner_pid": 14612,
+  "server_pid": 20488,
+  "started": "2026-12-03T16:56:21+03:00",
+  "args": [
+    "C:\\Users\\rpden\\OneDrive\\Desktop\\Диплом\\НАРАБОТКИ\\Локальный ИИ\\llama-cpu\\llama-server.exe",
+    "-m",
+    "C:\\Users\\rpden\\OneDrive\\Desktop\\Диплом\\НАРАБОТКИ\\Локальный ИИ\\Модели\\Ternary-Bonsai-2-9B-PQ2_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8098",
+    "-c",
+    "8192",
+    "-t",
+    "6",
+    "-ngl",
+    "0",
+    "--parallel",
+    "1"
+  ]
+}

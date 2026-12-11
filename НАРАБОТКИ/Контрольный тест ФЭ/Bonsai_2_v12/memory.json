@@ -1,0 +1,545 @@
+{
+  "samples": [
+    {
+      "time": "2026-12-03T16:56:36+03:00",
+      "working_set_bytes": 2594635776,
+      "peak_working_set_bytes": 2649575424,
+      "commit_bytes": 1091346432
+    },
+    {
+      "time": "2026-12-03T16:56:46+03:00",
+      "working_set_bytes": 2594635776,
+      "peak_working_set_bytes": 2649575424,
+      "commit_bytes": 1091346432
+    },
+    {
+      "time": "2026-12-03T16:56:56+03:00",
+      "working_set_bytes": 2653949952,
+      "peak_working_set_bytes": 2653949952,
+      "commit_bytes": 1144147968
+    },
+    {
+      "time": "2026-12-03T16:57:06+03:00",
+      "working_set_bytes": 2720350208,
+      "peak_working_set_bytes": 2746765312,
+      "commit_bytes": 1213546496
+    },
+    {
+      "time": "2026-12-03T16:57:16+03:00",
+      "working_set_bytes": 2720399360,
+      "peak_working_set_bytes": 2746765312,
+      "commit_bytes": 1213546496
+    },
+    {
+      "time": "2026-12-03T16:57:26+03:00",
+      "working_set_bytes": 2720464896,
+      "peak_working_set_bytes": 2746765312,
+      "commit_bytes": 1213431808
+    },
+    {
+      "time": "2026-12-03T16:57:36+03:00",
+      "working_set_bytes": 2788278272,
+      "peak_working_set_bytes": 2837831680,
+      "commit_bytes": 1270263808
+    },
+    {
+      "time": "2026-12-03T16:57:46+03:00",
+      "working_set_bytes": 2788024320,
+      "peak_working_set_bytes": 2837831680,
+      "commit_bytes": 1270272000
+    },
+    {
+      "time": "2026-12-03T16:57:56+03:00",
+      "working_set_bytes": 2757709824,
+      "peak_working_set_bytes": 2933612544,
+      "commit_bytes": 1354940416
+    },
+    {
+      "time": "2026-12-03T16:58:06+03:00",
+      "working_set_bytes": 2757709824,
+      "peak_working_set_bytes": 2933612544,
+      "commit_bytes": 1354940416
+    },
+    {
+      "time": "2026-12-03T16:58:16+03:00",
+      "working_set_bytes": 2757709824,
+      "peak_working_set_bytes": 2933612544,
+      "commit_bytes": 1354940416
+    },
+    {
+      "time": "2026-12-03T16:58:26+03:00",
+      "working_set_bytes": 2860277760,
+      "peak_working_set_bytes": 2933612544,
+      "commit_bytes": 1461956608
+    },
+    {
+      "time": "2026-12-03T16:58:36+03:00",
+      "working_set_bytes": 2879295488,
+      "peak_working_set_bytes": 2933612544,
+      "commit_bytes": 1485303808
+    },
+    {
+      "time": "2026-12-03T16:58:46+03:00",
+      "working_set_bytes": 2879295488,
+      "peak_working_set_bytes": 2933612544,
+      "commit_bytes": 1485303808
+    },
+    {
+      "time": "2026-12-03T16:58:56+03:00",
+      "working_set_bytes": 2879295488,
+      "peak_working_set_bytes": 2933612544,
+      "commit_bytes": 1485303808
+    },
+    {
+      "time": "2026-12-03T16:59:06+03:00",
+      "working_set_bytes": 2965897216,
+      "peak_working_set_bytes": 2986229760,
+      "commit_bytes": 1582505984
+    },
+    {
+      "time": "2026-12-03T16:59:16+03:00",
+      "working_set_bytes": 2939449344,
+      "peak_working_set_bytes": 2986229760,
+      "commit_bytes": 1542057984
+    },
+    {
+      "time": "2026-12-03T16:59:26+03:00",
+      "working_set_bytes": 2883018752,
+      "peak_working_set_bytes": 3183677440,
+      "commit_bytes": 1489195008
+    },
+    {
+      "time": "2026-12-03T16:59:36+03:00",
+      "working_set_bytes": 2883018752,
+      "peak_working_set_bytes": 3183677440,
+      "commit_bytes": 1489195008
+    },
+    {
+      "time": "2026-12-03T16:59:46+03:00",
+      "working_set_bytes": 2883018752,
+      "peak_working_set_bytes": 3183677440,
+      "commit_bytes": 1489195008
+    },
+    {
+      "time": "2026-12-03T16:59:56+03:00",
+      "working_set_bytes": 2883018752,
+      "peak_working_set_bytes": 3183677440,
+      "commit_bytes": 1489195008
+    },
+    {
+      "time": "2026-12-03T17:00:06+03:00",
+      "working_set_bytes": 2881122304,
+      "peak_working_set_bytes": 3183677440,
+      "commit_bytes": 1542844416
+    },
+    {
+      "time": "2026-12-03T17:00:16+03:00",
+      "working_set_bytes": 2881679360,
+      "peak_working_set_bytes": 3183677440,
+      "commit_bytes": 1543852032
+    },
+    {
+      "time": "2026-12-03T17:00:26+03:00",
+      "working_set_bytes": 2883743744,
+      "peak_working_set_bytes": 3183677440,
+      "commit_bytes": 1543868416
+    },
+    {
+      "time": "2026-12-03T17:00:36+03:00",
+      "working_set_bytes": 2886340608,
+      "peak_working_set_bytes": 3183677440,
+      "commit_bytes": 1543892992
+    },
+    {
+      "time": "2026-12-03T17:00:46+03:00",
+      "working_set_bytes": 2839535616,
+      "peak_working_set_bytes": 3183677440,
+      "commit_bytes": 1494913024
+    },
+    {
+      "time": "2026-12-03T17:00:56+03:00",
+      "working_set_bytes": 2892701696,
+      "peak_working_set_bytes": 3183677440,
+      "commit_bytes": 1547710464
+    },
+    {
+      "time": "2026-12-03T17:01:06+03:00",
+      "working_set_bytes": 2892701696,
+      "peak_working_set_bytes": 3183677440,
+      "commit_bytes": 1547710464
+    },
+    {
+      "time": "2026-12-03T17:01:16+03:00",
+      "working_set_bytes": 2892701696,
+      "peak_working_set_bytes": 3183677440,
+      "commit_bytes": 1547710464
+    },
+    {
+      "time": "2026-12-03T17:01:26+03:00",
+      "working_set_bytes": 2893705216,
+      "peak_working_set_bytes": 3183677440,
+      "commit_bytes": 1547743232
+    },
+    {
+      "time": "2026-12-03T17:01:36+03:00",
+      "working_set_bytes": 2949496832,
+      "peak_working_set_bytes": 3183677440,
+      "commit_bytes": 1605148672
+    },
+    {
+      "time": "2026-12-03T17:01:46+03:00",
+      "working_set_bytes": 2949292032,
+      "peak_working_set_bytes": 3183677440,
+      "commit_bytes": 1603424256
+    },
+    {
+      "time": "2026-12-03T17:01:56+03:00",
+      "working_set_bytes": 2878480384,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1544740864
+    },
+    {
+      "time": "2026-12-03T17:02:06+03:00",
+      "working_set_bytes": 2878480384,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1544740864
+    },
+    {
+      "time": "2026-12-03T17:02:16+03:00",
+      "working_set_bytes": 2878480384,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1544740864
+    },
+    {
+      "time": "2026-12-03T17:02:26+03:00",
+      "working_set_bytes": 2878480384,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1544740864
+    },
+    {
+      "time": "2026-12-03T17:02:36+03:00",
+      "working_set_bytes": 2934235136,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1599905792
+    },
+    {
+      "time": "2026-12-03T17:02:46+03:00",
+      "working_set_bytes": 2934263808,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1599909888
+    },
+    {
+      "time": "2026-12-03T17:02:56+03:00",
+      "working_set_bytes": 2934300672,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1599909888
+    },
+    {
+      "time": "2026-12-03T17:03:06+03:00",
+      "working_set_bytes": 2934292480,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1600299008
+    },
+    {
+      "time": "2026-12-03T17:03:16+03:00",
+      "working_set_bytes": 2936410112,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1600299008
+    },
+    {
+      "time": "2026-12-03T17:03:26+03:00",
+      "working_set_bytes": 3030704128,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1696780288
+    },
+    {
+      "time": "2026-12-03T17:03:37+03:00",
+      "working_set_bytes": 3083399168,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1749577728
+    },
+    {
+      "time": "2026-12-03T17:03:47+03:00",
+      "working_set_bytes": 3083399168,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1749577728
+    },
+    {
+      "time": "2026-12-03T17:03:57+03:00",
+      "working_set_bytes": 3083399168,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1749577728
+    },
+    {
+      "time": "2026-12-03T17:04:07+03:00",
+      "working_set_bytes": 3136233472,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1802375168
+    },
+    {
+      "time": "2026-12-03T17:04:17+03:00",
+      "working_set_bytes": 3136233472,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1802375168
+    },
+    {
+      "time": "2026-12-03T17:04:27+03:00",
+      "working_set_bytes": 3136233472,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1802375168
+    },
+    {
+      "time": "2026-12-03T17:04:37+03:00",
+      "working_set_bytes": 3136233472,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1802375168
+    },
+    {
+      "time": "2026-12-03T17:04:47+03:00",
+      "working_set_bytes": 3136233472,
+      "peak_working_set_bytes": 3238461440,
+      "commit_bytes": 1802375168
+    },
+    {
+      "time": "2026-12-03T17:04:57+03:00",
+      "working_set_bytes": 3191672832,
+      "peak_working_set_bytes": 3238658048,
+      "commit_bytes": 1856196608
+    },
+    {
+      "time": "2026-12-03T17:05:07+03:00",
+      "working_set_bytes": 3136352256,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1798676480
+    },
+    {
+      "time": "2026-12-03T17:05:17+03:00",
+      "working_set_bytes": 3136352256,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1798676480
+    },
+    {
+      "time": "2026-12-03T17:05:27+03:00",
+      "working_set_bytes": 3136352256,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1798676480
+    },
+    {
+      "time": "2026-12-03T17:05:37+03:00",
+      "working_set_bytes": 3136352256,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1798676480
+    },
+    {
+      "time": "2026-12-03T17:05:47+03:00",
+      "working_set_bytes": 3136352256,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1798676480
+    },
+    {
+      "time": "2026-12-03T17:05:57+03:00",
+      "working_set_bytes": 3136880640,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1798676480
+    },
+    {
+      "time": "2026-12-03T17:06:07+03:00",
+      "working_set_bytes": 3137929216,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1798676480
+    },
+    {
+      "time": "2026-12-03T17:06:17+03:00",
+      "working_set_bytes": 3138715648,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1798676480
+    },
+    {
+      "time": "2026-12-03T17:06:27+03:00",
+      "working_set_bytes": 3139780608,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1798705152
+    },
+    {
+      "time": "2026-12-03T17:06:37+03:00",
+      "working_set_bytes": 3142176768,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1798705152
+    },
+    {
+      "time": "2026-12-03T17:06:47+03:00",
+      "working_set_bytes": 3199954944,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1851506688
+    },
+    {
+      "time": "2026-12-03T17:06:57+03:00",
+      "working_set_bytes": 3202060288,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1851506688
+    },
+    {
+      "time": "2026-12-03T17:07:07+03:00",
+      "working_set_bytes": 3205255168,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1851506688
+    },
+    {
+      "time": "2026-12-03T17:07:17+03:00",
+      "working_set_bytes": 3209515008,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1851506688
+    },
+    {
+      "time": "2026-12-03T17:07:27+03:00",
+      "working_set_bytes": 3211644928,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1851506688
+    },
+    {
+      "time": "2026-12-03T17:07:37+03:00",
+      "working_set_bytes": 3271577600,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1904902144
+    },
+    {
+      "time": "2026-12-03T17:07:47+03:00",
+      "working_set_bytes": 3274354688,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1904902144
+    },
+    {
+      "time": "2026-12-03T17:07:57+03:00",
+      "working_set_bytes": 3276337152,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1904902144
+    },
+    {
+      "time": "2026-12-03T17:08:07+03:00",
+      "working_set_bytes": 3278315520,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1904902144
+    },
+    {
+      "time": "2026-12-03T17:08:17+03:00",
+      "working_set_bytes": 3281281024,
+      "peak_working_set_bytes": 3446333440,
+      "commit_bytes": 1904902144
+    },
+    {
+      "time": "2026-12-03T17:08:27+03:00",
+      "working_set_bytes": 3415711744,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2037927936
+    },
+    {
+      "time": "2026-12-03T17:08:37+03:00",
+      "working_set_bytes": 3415711744,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2037927936
+    },
+    {
+      "time": "2026-12-03T17:08:47+03:00",
+      "working_set_bytes": 3468414976,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2090729472
+    },
+    {
+      "time": "2026-12-03T17:08:57+03:00",
+      "working_set_bytes": 3468414976,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2090729472
+    },
+    {
+      "time": "2026-12-03T17:09:07+03:00",
+      "working_set_bytes": 3468414976,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2090729472
+    },
+    {
+      "time": "2026-12-03T17:09:17+03:00",
+      "working_set_bytes": 3468414976,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2090729472
+    },
+    {
+      "time": "2026-12-03T17:09:27+03:00",
+      "working_set_bytes": 3468414976,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2090729472
+    },
+    {
+      "time": "2026-12-03T17:09:37+03:00",
+      "working_set_bytes": 3468414976,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2090729472
+    },
+    {
+      "time": "2026-12-03T17:09:47+03:00",
+      "working_set_bytes": 3468414976,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2090729472
+    },
+    {
+      "time": "2026-12-03T17:09:57+03:00",
+      "working_set_bytes": 3468414976,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2090729472
+    },
+    {
+      "time": "2026-12-03T17:10:07+03:00",
+      "working_set_bytes": 3468410880,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2090729472
+    },
+    {
+      "time": "2026-12-03T17:10:17+03:00",
+      "working_set_bytes": 3468410880,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2090729472
+    },
+    {
+      "time": "2026-12-03T17:10:27+03:00",
+      "working_set_bytes": 3468410880,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2090729472
+    },
+    {
+      "time": "2026-12-03T17:10:37+03:00",
+      "working_set_bytes": 3521409024,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2143526912
+    },
+    {
+      "time": "2026-12-03T17:10:47+03:00",
+      "working_set_bytes": 3521409024,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2143526912
+    },
+    {
+      "time": "2026-12-03T17:10:57+03:00",
+      "working_set_bytes": 3521409024,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2143526912
+    },
+    {
+      "time": "2026-12-03T17:11:07+03:00",
+      "working_set_bytes": 3521409024,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2143526912
+    },
+    {
+      "time": "2026-12-03T17:11:17+03:00",
+      "working_set_bytes": 3521191936,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2143526912
+    },
+    {
+      "time": "2026-12-03T17:11:27+03:00",
+      "working_set_bytes": 3589873664,
+      "peak_working_set_bytes": 3629469696,
+      "commit_bytes": 2217803776
+    }
+  ],
+  "peak_working_set_bytes": 3629469696
+}

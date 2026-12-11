@@ -1,0 +1,783 @@
+{
+  "summary": {
+    "old_needs_review": 13,
+    "new_needs_review": 99,
+    "old_facts": 366,
+    "new_facts": 361,
+    "old_invalid": 87,
+    "new_invalid": 1
+  },
+  "note": "Revalidation of old responses only. Source-format acceptance is not semantic accuracy.",
+  "records": [
+    {
+      "patent_id": "RU170616U1",
+      "field": "abstract",
+      "previous": "needs_review",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU170616U1",
+      "field": "description",
+      "previous": "needs_review",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2191942C2",
+      "field": "abstract",
+      "previous": "needs_review",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2191942C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2432662C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2432662C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2743471C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2743471C2",
+      "field": "description",
+      "previous": "needs_review",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2170846C2",
+      "field": "abstract",
+      "previous": "needs_review",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2170846C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2193683C2",
+      "field": "abstract",
+      "previous": "needs_review",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2193683C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2531103C2",
+      "field": "abstract",
+      "previous": "needs_review",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2531103C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2602707C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2602707C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU193286U1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU193286U1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU197094U1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU197094U1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2680182C1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2680182C1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2700902C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2700902C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU194264U1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU194264U1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2595735C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2595735C2",
+      "field": "description",
+      "previous": "needs_review",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU209363U1",
+      "field": "abstract",
+      "previous": "needs_review",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU209363U1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2521533C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2521533C2",
+      "field": "description",
+      "previous": "needs_review",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2478810C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2478810C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2566209C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2566209C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2688131C1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2688131C1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU185177U1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU185177U1",
+      "field": "description",
+      "previous": "needs_review",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2383002C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2383002C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2353499C2",
+      "field": "abstract",
+      "previous": "needs_review",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2353499C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU180997U1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU180997U1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2526635C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2526635C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2657389C1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2657389C1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU190279U1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU190279U1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2435649C1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2435649C1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2534330C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2534330C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2387849C1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2387849C1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2529983C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2529983C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2702921C1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2702921C1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2663785C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2663785C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2703355C2",
+      "field": "abstract",
+      "previous": "needs_review",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2703355C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2592691C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2592691C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2559865C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2559865C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU106307U1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU106307U1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU169595U1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU169595U1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU175268U1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU175268U1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU175942U1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU175942U1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU177013U1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU177013U1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU182830U1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU182830U1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU184645U1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU184645U1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2013638C1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2013638C1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "invalid",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2062348C1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2062348C1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2062349C1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2062349C1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2737467C1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2737467C1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2553837C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2553837C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2750082C2",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2750082C2",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU2722126C1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": [
+        "Причинная связь требует смысловой проверки по выбранным предложениям"
+      ]
+    },
+    {
+      "patent_id": "RU2722126C1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU155442U1",
+      "field": "abstract",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    },
+    {
+      "patent_id": "RU155442U1",
+      "field": "description",
+      "previous": "invalid",
+      "reprocessed": "needs_review",
+      "warnings": []
+    }
+  ]
+}

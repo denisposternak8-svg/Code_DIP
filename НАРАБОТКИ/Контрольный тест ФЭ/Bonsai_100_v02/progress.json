@@ -1,0 +1,15 @@
+{
+  "updated": "2026-11-19T19:32:22+03:00",
+  "status": "stopped",
+  "completed_patents": 10,
+  "total_patents": 100,
+  "active": null,
+  "saved_patents": 10,
+  "extraction_checks": {
+    "needs_review": 20
+  },
+  "proposed_matches": 7,
+  "saved_calls": 40,
+  "total_call_seconds": 7204.5,
+  "fatal": null
+}

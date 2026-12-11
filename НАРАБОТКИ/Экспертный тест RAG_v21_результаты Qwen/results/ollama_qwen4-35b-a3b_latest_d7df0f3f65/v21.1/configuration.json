@@ -1,0 +1,11 @@
+{
+  "model": "qwen4-35b-a3b:latest",
+  "api": "http://127.0.0.1:11434",
+  "backend": "ollama",
+  "version": "v21",
+  "temperature": 0,
+  "seed": 42,
+  "max_tokens": 4000,
+  "catalog_sha256": "3865a809910fff733c00b959b3406028227962f65e977af0183d27d29d616931",
+  "plan_sha256": "91d8275ceb968b6150629a7ca6c423b5df64aa133586159cc3270e5df2a344a3"
+}

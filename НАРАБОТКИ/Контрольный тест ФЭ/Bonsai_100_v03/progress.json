@@ -1,0 +1,15 @@
+{
+  "updated": "2026-11-19T23:09:07+03:00",
+  "status": "failed",
+  "completed_patents": 32,
+  "total_patents": 100,
+  "active": null,
+  "saved_patents": 33,
+  "extraction_checks": {
+    "needs_review": 65
+  },
+  "proposed_matches": 31,
+  "saved_calls": 130,
+  "total_call_seconds": 12548.5,
+  "fatal": "PermissionError(13, 'Отказано в доступе')"
+}

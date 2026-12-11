@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\rpden\OneDrive\Desktop\Диплом\НАРАБОТКИ\служебное\Тест 100 Bonsai v03\batch100.py", line 192, in run
+    checkpoint_report(status,active)
+  File "C:\Users\rpden\OneDrive\Desktop\Диплом\НАРАБОТКИ\служебное\Тест 100 Bonsai v03\batch100.py", line 113, in checkpoint_report
+    save(OUT/'progress.json',progress)
+  File "C:\Users\rpden\OneDrive\Desktop\Диплом\НАРАБОТКИ\служебное\Тест 100 Bonsai v03\batch100.py", line 26, in save
+    os.replace(tmp,path)
+PermissionError: [WinError 5] Отказано в доступе: 'C:\\Users\\rpden\\OneDrive\\Desktop\\Диплом\\НАРАБОТКИ\\Контрольный тест ФЭ\\Bonsai_100_v03\\progress.json.tmp' -> 'C:\\Users\\rpden\\OneDrive\\Desktop\\Диплом\\НАРАБОТКИ\\Контрольный тест ФЭ\\Bonsai_100_v03\\progress.json'

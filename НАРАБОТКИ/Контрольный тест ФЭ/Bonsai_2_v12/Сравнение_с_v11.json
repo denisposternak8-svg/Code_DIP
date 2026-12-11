@@ -1,0 +1,1134 @@
+{
+  "status": "completed",
+  "baseline": {
+    "patents": 2,
+    "windows": 4,
+    "calls": 5,
+    "seconds": 696.834,
+    "extraction_seconds": 575.336,
+    "match_seconds": 121.498,
+    "generated_tokens": 2312,
+    "facts": 6,
+    "extraction_status": {
+      "needs_review": 3,
+      "invalid": 1
+    },
+    "accepted": []
+  },
+  "updated": {
+    "patents": 2,
+    "windows": 4,
+    "calls": 8,
+    "seconds": 905.85,
+    "extraction_seconds": 448.359,
+    "match_seconds": 457.491,
+    "generated_tokens": 1912,
+    "facts": 11,
+    "extraction_status": {
+      "needs_review": 4
+    },
+    "accepted": []
+  },
+  "pairs": [
+    {
+      "patent_id": "RU170616U1",
+      "field": "abstract",
+      "old_extraction": {
+        "input": "ультразвуковые колебания",
+        "object": "моторное масло",
+        "output": "снижение вязкости",
+        "effect_name": "снижение вязкости",
+        "evidence": "Технический результат направлен на обеспечение возможности ультразвукового воздействия на моторное масло с целью снижения его вязкости в условиях низких температур.",
+        "evidence_spans": [
+          {
+            "id": 2,
+            "start": 98,
+            "end": 262,
+            "text": "Технический результат направлен на обеспечение возможности ультразвукового воздействия на моторное масло с целью снижения его вязкости в условиях низких температур."
+          },
+          {
+            "id": 5,
+            "start": 817,
+            "end": 1133,
+            "text": "Под воздействием ультразвуковых колебаний от излучателя, который подключен через автоматический регулятор подачи напряжения к аккумуляторной батарее, снижается вязкость масла вследствие растворения застывших парафинов, замерзших кристаллов воды, а также диспергирования и гомогенизации содержащихся в масле примесей."
+          }
+        ]
+      },
+      "new_extraction": {
+        "input": "ультразвуковые колебания",
+        "object": "моторное масло",
+        "output": "снижение вязкости",
+        "effect_name": "снижение вязкости",
+        "evidence": "Технический результат направлен на обеспечение возможности ультразвукового воздействия на моторное масло с целью снижения его вязкости в условиях низких температур.",
+        "evidence_spans": [
+          {
+            "id": 2,
+            "start": 98,
+            "end": 262,
+            "text": "Технический результат направлен на обеспечение возможности ультразвукового воздействия на моторное масло с целью снижения его вязкости в условиях низких температур."
+          },
+          {
+            "id": 5,
+            "start": 817,
+            "end": 1133,
+            "text": "Под воздействием ультразвуковых колебаний от излучателя, который подключен через автоматический регулятор подачи напряжения к аккумуляторной батарее, снижается вязкость масла вследствие растворения застывших парафинов, замерзших кристаллов воды, а также диспергирования и гомогенизации содержащихся в масле примесей."
+          }
+        ]
+      },
+      "old_status": "needs_review",
+      "new_status": "needs_review",
+      "new_warnings": [],
+      "new_accepted": [],
+      "new_reason": "Предложенные карточки (519, 144, 261) описывают эффекты поглощения звука, изменения высоты столба жидкости в капилляре или коэффициенты поглощения на границах фаз. Они не подтвержд",
+      "old_facts": [],
+      "new_facts": [
+        {
+          "category": "operating_condition",
+          "subject": "моторное масло",
+          "parameter": "температура",
+          "value_text": null,
+          "unit": null,
+          "sentence_ids": [
+            2
+          ],
+          "role": "unspecified",
+          "context": "unspecified",
+          "relation": "uncertain",
+          "evidence": [
+            {
+              "field": "abstract",
+              "start": 98,
+              "end": 262,
+              "text": "Технический результат направлен на обеспечение возможности ультразвукового воздействия на моторное масло с целью снижения его вязкости в условиях низких температур."
+            }
+          ],
+          "criteria": [
+            "K5"
+          ],
+          "terminology": {
+            "parameter_terms": [
+              {
+                "id": "VOZ11_FIZVEL_R2_1",
+                "name": "ТЕМПЕРАТУРА (К)",
+                "matched_label": "ТЕМПЕРАТУРА  ",
+                "match_source": "xml_label",
+                "specificity": 1,
+                "parent": "VOZ11_FIZVEL_R2",
+                "path_ids": [
+                  "ROOT",
+                  "SERVICE",
+                  "ALLACTIONS",
+                  "VOZ11",
+                  "VOZ11_FIZVEL",
+                  "VOZ11_FIZVEL_R2",
+                  "VOZ11_FIZVEL_R2_1"
+                ],
+                "quantity_family": "temperature",
+                "qualifiers": [],
+                "context_action": "VOZ11",
+                "context_status": "general",
+                "retrieval_eligible": true
+              }
+            ],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": "temperature",
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "qualitative_value": "низких",
+          "metadata_origin": "unresolved_compact",
+          "role_review_required": true,
+          "call_id": "001-001",
+          "mechanism_association": "needs_review"
+        }
+      ],
+      "extraction_seconds_old": 130.968,
+      "extraction_seconds_new": 88.091
+    },
+    {
+      "patent_id": "RU170616U1",
+      "field": "description",
+      "old_extraction": {
+        "input": "ультразвуковые волны",
+        "object": "моторное масло",
+        "output": "снижение вязкости",
+        "effect_name": "снижение вязкости",
+        "evidence": "Через определенное количество времени ультразвуковые волны снижают вязкость моторного масла, находящегося в картере, до состояния, обеспечивающего надежную эксплуатацию двигателя.",
+        "evidence_spans": [
+          {
+            "id": 6,
+            "start": 618,
+            "end": 797,
+            "text": "Через определенное количество времени ультразвуковые волны снижают вязкость моторного масла, находящегося в картере, до состояния, обеспечивающего надежную эксплуатацию двигателя."
+          }
+        ]
+      },
+      "new_extraction": {
+        "input": "Напряжение бортовой сети",
+        "object": "пьезоэлектрический излучатель",
+        "output": "снижение вязкости моторного масла",
+        "effect_name": null,
+        "evidence": "Напряжение бортовой сети через включатель и автоматический регулятор подачи напряжения поступает на пьезоэлектрический излучатель.",
+        "evidence_spans": [
+          {
+            "id": 4,
+            "start": 396,
+            "end": 526,
+            "text": "Напряжение бортовой сети через включатель и автоматический регулятор подачи напряжения поступает на пьезоэлектрический излучатель."
+          },
+          {
+            "id": 6,
+            "start": 618,
+            "end": 797,
+            "text": "Через определенное количество времени ультразвуковые волны снижают вязкость моторного масла, находящегося в картере, до состояния, обеспечивающего надежную эксплуатацию двигателя."
+          },
+          {
+            "id": 7,
+            "start": 798,
+            "end": 1167,
+            "text": "Отличительными признаком от прототипа является то, что система дополнительно снабжена пьезоэлектрическим излучателем, который крепится к масляному картеру системы смазки и питается от бортовой сети автомобиля, что снижает вязкость масла при воздействии на стенки масляного картера излучателя без потери эксплуатационных свойств масла (Патент RU 2075619 МПК F02M 27/08)."
+          }
+        ]
+      },
+      "old_status": "needs_review",
+      "new_status": "needs_review",
+      "new_warnings": [],
+      "new_accepted": [],
+      "new_reason": "Карточки не подходят: IDFE 319 описывает эффект Поккельса (изменение преломления), а не вязкость; IDFE 811 описывает механический момент, а не вязкость; IDFE 835 описывает ударную黏",
+      "old_facts": [
+        {
+          "category": "performance",
+          "subject": "моторное масло",
+          "parameter": "вязкость",
+          "value_text": null,
+          "unit": null,
+          "role": "test",
+          "context": "prior_art",
+          "relation": "other",
+          "sentence_ids": [
+            6
+          ],
+          "evidence": [
+            {
+              "field": "description",
+              "start": 5988,
+              "end": 6167,
+              "text": "Через определенное количество времени ультразвуковые волны снижают вязкость моторного масла, находящегося в картере, до состояния, обеспечивающего надежную эксплуатацию двигателя."
+            }
+          ],
+          "criteria": [
+            "K4"
+          ],
+          "terminology": {
+            "parameter_terms": [],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "qualitative_value": "до состояния, обеспечивающего надежную эксплуатацию",
+          "call_id": "001-002",
+          "mechanism_association": "needs_review"
+        }
+      ],
+      "new_facts": [
+        {
+          "category": "operating_condition",
+          "subject": "моторное масло",
+          "parameter": "вязкость",
+          "value_text": null,
+          "unit": null,
+          "sentence_ids": [
+            6
+          ],
+          "role": "unspecified",
+          "context": "unspecified",
+          "relation": "uncertain",
+          "evidence": [
+            {
+              "field": "description",
+              "start": 5988,
+              "end": 6167,
+              "text": "Через определенное количество времени ультразвуковые волны снижают вязкость моторного масла, находящегося в картере, до состояния, обеспечивающего надежную эксплуатацию двигателя."
+            }
+          ],
+          "criteria": [
+            "K5"
+          ],
+          "terminology": {
+            "parameter_terms": [],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "qualitative_value": "до состояния, обеспечивающего надежную эксплуатацию двигателя",
+          "metadata_origin": "unresolved_compact",
+          "role_review_required": true,
+          "call_id": "001-003",
+          "mechanism_association": "needs_review"
+        },
+        {
+          "category": "manufacturing",
+          "subject": "система смазывания",
+          "parameter": "добавление пьезоэлектрического излучателя",
+          "value_text": null,
+          "unit": null,
+          "sentence_ids": [
+            7
+          ],
+          "role": "unspecified",
+          "context": "unspecified",
+          "relation": "uncertain",
+          "evidence": [
+            {
+              "field": "description",
+              "start": 6168,
+              "end": 6537,
+              "text": "Отличительными признаком от прототипа является то, что система дополнительно снабжена пьезоэлектрическим излучателем, который крепится к масляному картеру системы смазки и питается от бортовой сети автомобиля, что снижает вязкость масла при воздействии на стенки масляного картера излучателя без потери эксплуатационных свойств масла (Патент RU 2075619 МПК F02M 27/08)."
+            }
+          ],
+          "criteria": [
+            "K7"
+          ],
+          "terminology": {
+            "parameter_terms": [],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "metadata_origin": "unresolved_compact",
+          "role_review_required": true,
+          "call_id": "001-003",
+          "mechanism_association": "needs_review"
+        },
+        {
+          "category": "prototype",
+          "subject": "система смазывания",
+          "parameter": "крепление пьезоэлектрического излучателя",
+          "value_text": null,
+          "unit": null,
+          "sentence_ids": [
+            7
+          ],
+          "role": "unspecified",
+          "context": "unspecified",
+          "relation": "uncertain",
+          "evidence": [
+            {
+              "field": "description",
+              "start": 6168,
+              "end": 6537,
+              "text": "Отличительными признаком от прототипа является то, что система дополнительно снабжена пьезоэлектрическим излучателем, который крепится к масляному картеру системы смазки и питается от бортовой сети автомобиля, что снижает вязкость масла при воздействии на стенки масляного картера излучателя без потери эксплуатационных свойств масла (Патент RU 2075619 МПК F02M 27/08)."
+            }
+          ],
+          "criteria": [
+            "K4"
+          ],
+          "terminology": {
+            "parameter_terms": [],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "qualitative_value": "к масляному картеру",
+          "metadata_origin": "unresolved_compact",
+          "role_review_required": true,
+          "call_id": "001-003",
+          "mechanism_association": "needs_review"
+        },
+        {
+          "category": "prototype",
+          "subject": "система смазывания",
+          "parameter": "питание пьезоэлектрического излучателя",
+          "value_text": null,
+          "unit": null,
+          "sentence_ids": [
+            7
+          ],
+          "role": "unspecified",
+          "context": "unspecified",
+          "relation": "uncertain",
+          "evidence": [
+            {
+              "field": "description",
+              "start": 6168,
+              "end": 6537,
+              "text": "Отличительными признаком от прототипа является то, что система дополнительно снабжена пьезоэлектрическим излучателем, который крепится к масляному картеру системы смазки и питается от бортовой сети автомобиля, что снижает вязкость масла при воздействии на стенки масляного картера излучателя без потери эксплуатационных свойств масла (Патент RU 2075619 МПК F02M 27/08)."
+            }
+          ],
+          "criteria": [
+            "K4"
+          ],
+          "terminology": {
+            "parameter_terms": [],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "qualitative_value": "бортовой сети автомобиля",
+          "metadata_origin": "unresolved_compact",
+          "role_review_required": true,
+          "call_id": "001-003",
+          "mechanism_association": "needs_review"
+        }
+      ],
+      "extraction_seconds_old": 101.027,
+      "extraction_seconds_new": 80.09
+    },
+    {
+      "patent_id": "RU2191942C2",
+      "field": "abstract",
+      "old_extraction": {
+        "input": "импульсная электрическая нагрузка",
+        "object": "пьезоэлектрический элемент",
+        "output": "аналогично пульсирующее возвратно-поступательное движение с изменением расстояния между торцами",
+        "effect_name": null,
+        "evidence": "Причем этот элемент при приложении к его электродам импульсной электрической нагрузки совершает аналогично пульсирующее возвратно-поступательное движение с изменением расстояния между его двумя расположенными друг напротив друга торцами.",
+        "evidence_spans": [
+          {
+            "id": 4,
+            "start": 519,
+            "end": 756,
+            "text": "Причем этот элемент при приложении к его электродам импульсной электрической нагрузки совершает аналогично пульсирующее возвратно-поступательное движение с изменением расстояния между его двумя расположенными друг напротив друга торцами."
+          }
+        ]
+      },
+      "new_extraction": {
+        "input": "импульсная электрическая нагрузка",
+        "object": "пьезоэлектрический элемент",
+        "output": "аналогично пульсирующее возвратно-поступательное движение с изменением расстояния между его двумя расположенными друг напротив друга торцами",
+        "effect_name": null,
+        "evidence": "Причем этот элемент при приложении к его электродам импульсной электрической нагрузки совершает аналогично пульсирующее возвратно-поступательное движение с изменением расстояния между его двумя расположенными друг напротив друга торцами.",
+        "evidence_spans": [
+          {
+            "id": 4,
+            "start": 519,
+            "end": 756,
+            "text": "Причем этот элемент при приложении к его электродам импульсной электрической нагрузки совершает аналогично пульсирующее возвратно-поступательное движение с изменением расстояния между его двумя расположенными друг напротив друга торцами."
+          }
+        ]
+      },
+      "old_status": "needs_review",
+      "new_status": "needs_review",
+      "new_warnings": [],
+      "new_accepted": [],
+      "new_reason": "В патенте [4] описано действие «импульсной электрической нагрузки» на «пьезоэлектрический элемент», что приводит к «пульсирующему возвратно-поступательному движению». Однако в карт",
+      "old_facts": [],
+      "new_facts": [
+        {
+          "category": "operating_condition",
+          "subject": "пьезоэлектрический элемент",
+          "parameter": "приложение импульсной электрической нагрузки",
+          "value_text": null,
+          "unit": null,
+          "sentence_ids": [
+            4
+          ],
+          "role": "unspecified",
+          "context": "unspecified",
+          "relation": "uncertain",
+          "evidence": [
+            {
+              "field": "abstract",
+              "start": 519,
+              "end": 756,
+              "text": "Причем этот элемент при приложении к его электродам импульсной электрической нагрузки совершает аналогично пульсирующее возвратно-поступательное движение с изменением расстояния между его двумя расположенными друг напротив друга торцами."
+            }
+          ],
+          "criteria": [
+            "K5"
+          ],
+          "terminology": {
+            "parameter_terms": [
+              {
+                "id": "VOZ10_VREM5",
+                "name": "ИМПУЛЬСНЫЙ",
+                "matched_label": "ИМПУЛЬСНЫЙ",
+                "match_source": "xml_label",
+                "specificity": 1,
+                "parent": "VOZ10_VREM4",
+                "path_ids": [
+                  "ROOT",
+                  "SERVICE",
+                  "ALLACTIONS",
+                  "VOZ10",
+                  "VOZ10_VREM",
+                  "VOZ10_VREM2",
+                  "VOZ10_VREM4",
+                  "VOZ10_VREM5"
+                ],
+                "quantity_family": null,
+                "qualifiers": [],
+                "context_action": "VOZ10",
+                "context_status": "unspecified",
+                "retrieval_eligible": false
+              },
+              {
+                "id": "VOZ1_VREM3",
+                "name": "ИМПУЛЬСНОЕ",
+                "matched_label": "ИМПУЛЬСНОЕ",
+                "match_source": "xml_label",
+                "specificity": 1,
+                "parent": "VOZ1_VREM2",
+                "path_ids": [
+                  "ROOT",
+                  "SERVICE",
+                  "ALLACTIONS",
+                  "VOZ1",
+                  "VOZ1_VREM",
+                  "VOZ1_VREM2",
+                  "VOZ1_VREM3"
+                ],
+                "quantity_family": null,
+                "qualifiers": [],
+                "context_action": "VOZ1",
+                "context_status": "unspecified",
+                "retrieval_eligible": false
+              },
+              {
+                "id": "VOZ4_VREM3",
+                "name": "ИМПУЛЬСНОЕ",
+                "matched_label": "ИМПУЛЬСНОЕ",
+                "match_source": "xml_label",
+                "specificity": 1,
+                "parent": "VOZ4_VREM2",
+                "path_ids": [
+                  "ROOT",
+                  "SERVICE",
+                  "ALLACTIONS",
+                  "VOZ4",
+                  "VOZ4_VREM",
+                  "VOZ4_VREM2",
+                  "VOZ4_VREM3"
+                ],
+                "quantity_family": null,
+                "qualifiers": [],
+                "context_action": "VOZ4",
+                "context_status": "unspecified",
+                "retrieval_eligible": false
+              },
+              {
+                "id": "VOZ9_VREM1",
+                "name": "ИМПУЛЬСНОЕ",
+                "matched_label": "ИМПУЛЬСНОЕ",
+                "match_source": "xml_label",
+                "specificity": 1,
+                "parent": "VOZ9_VREM",
+                "path_ids": [
+                  "ROOT",
+                  "SERVICE",
+                  "ALLACTIONS",
+                  "VOZ9",
+                  "VOZ9_VREM",
+                  "VOZ9_VREM1"
+                ],
+                "quantity_family": null,
+                "qualifiers": [],
+                "context_action": "VOZ9",
+                "context_status": "unspecified",
+                "retrieval_eligible": false
+              },
+              {
+                "id": "CE",
+                "name": "ЭЛЕКТРИЧЕСКИЕ",
+                "matched_label": "ЭЛЕКТРИЧЕСКИЕ",
+                "match_source": "xml_label",
+                "specificity": 1,
+                "parent": "C",
+                "path_ids": [
+                  "ROOT",
+                  "VOCBL",
+                  "DESCOBJECT",
+                  "C",
+                  "CE"
+                ],
+                "quantity_family": null,
+                "qualifiers": [],
+                "context_action": null,
+                "context_status": "general",
+                "retrieval_eligible": false
+              }
+            ],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "metadata_origin": "unresolved_compact",
+          "role_review_required": true,
+          "call_id": "002-001",
+          "mechanism_association": "needs_review"
+        },
+        {
+          "category": "performance",
+          "subject": "пьезоэлектрический элемент",
+          "parameter": "движение",
+          "value_text": null,
+          "unit": null,
+          "sentence_ids": [
+            4
+          ],
+          "role": "unspecified",
+          "context": "unspecified",
+          "relation": "uncertain",
+          "evidence": [
+            {
+              "field": "abstract",
+              "start": 519,
+              "end": 756,
+              "text": "Причем этот элемент при приложении к его электродам импульсной электрической нагрузки совершает аналогично пульсирующее возвратно-поступательное движение с изменением расстояния между его двумя расположенными друг напротив друга торцами."
+            }
+          ],
+          "criteria": [
+            "K4"
+          ],
+          "terminology": {
+            "parameter_terms": [],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "qualitative_value": "аналогично пульсирующее возвратно-поступательное",
+          "metadata_origin": "unresolved_compact",
+          "role_review_required": true,
+          "call_id": "002-001",
+          "mechanism_association": "needs_review"
+        }
+      ],
+      "extraction_seconds_old": 110.865,
+      "extraction_seconds_new": 84.466
+    },
+    {
+      "patent_id": "RU2191942C2",
+      "field": "description",
+      "old_extraction": {
+        "input": null,
+        "object": null,
+        "output": null,
+        "effect_name": null,
+        "evidence": null,
+        "evidence_spans": []
+      },
+      "new_extraction": {
+        "input": "электрическое переменное напряжение или импульсное электрическое напряжение",
+        "object": "толкателю 44",
+        "output": "открывает, соответственно, закрывает распределительный клапан 43",
+        "effect_name": null,
+        "evidence": "При приложении к пьезоэлектрическому приводу 1 электрического переменного напряжения или импульсного электрического напряжения пьезоэлектрический элемент 2 начинает совершать пульсирующие движения, которые через выполненный в виде толкателя удлиненный выступ 17 на пьезоэлектрическом элементе 2, соответственно на расположенной на нем торцевой пластине 5 передаются толкателю 44, в результате чего последний открывает, соответственно закрывает, распределительный клапан 43.",
+        "evidence_spans": [
+          {
+            "id": 3,
+            "start": 189,
+            "end": 662,
+            "text": "При приложении к пьезоэлектрическому приводу 1 электрического переменного напряжения или импульсного электрического напряжения пьезоэлектрический элемент 2 начинает совершать пульсирующие движения, которые через выполненный в виде толкателя удлиненный выступ 17 на пьезоэлектрическом элементе 2, соответственно на расположенной на нем торцевой пластине 5 передаются толкателю 44, в результате чего последний открывает, соответственно закрывает, распределительный клапан 43."
+          }
+        ]
+      },
+      "old_status": "invalid",
+      "new_status": "needs_review",
+      "new_warnings": [],
+      "new_accepted": [],
+      "new_reason": "Предложенный переход (электрическое напряжение -> движение толкателя -> открытие/закрытие клапана) описывает работу пьезоэлектрического приводного механизма и гидравлического клапн",
+      "old_facts": [
+        {
+          "category": "component",
+          "subject": "пьезоэлектрический элемент",
+          "parameter": "форма",
+          "value_text": null,
+          "unit": null,
+          "role": "unspecified",
+          "context": "unspecified",
+          "relation": "explicit",
+          "sentence_ids": [
+            3
+          ],
+          "evidence": [
+            {
+              "field": "description",
+              "start": 21645,
+              "end": 22118,
+              "text": "При приложении к пьезоэлектрическому приводу 1 электрического переменного напряжения или импульсного электрического напряжения пьезоэлектрический элемент 2 начинает совершать пульсирующие движения, которые через выполненный в виде толкателя удлиненный выступ 17 на пьезоэлектрическом элементе 2, соответственно на расположенной на нем торцевой пластине 5 передаются толкателю 44, в результате чего последний открывает, соответственно закрывает, распределительный клапан 43."
+            }
+          ],
+          "criteria": [
+            "K7",
+            "K8"
+          ],
+          "terminology": {
+            "parameter_terms": [
+              {
+                "id": "VOZ8_PROS12",
+                "name": "ФОРМА",
+                "matched_label": "ФОРМА",
+                "match_source": "xml_label",
+                "specificity": 1,
+                "parent": "VOZ8_PROS10",
+                "path_ids": [
+                  "ROOT",
+                  "SERVICE",
+                  "ALLACTIONS",
+                  "VOZ8",
+                  "VOZ8_PROS",
+                  "VOZ8_PROS10",
+                  "VOZ8_PROS12"
+                ],
+                "quantity_family": null,
+                "qualifiers": [],
+                "context_action": "VOZ8",
+                "context_status": "unspecified",
+                "retrieval_eligible": true
+              },
+              {
+                "id": "CPF",
+                "name": "ФОРМА",
+                "matched_label": "ФОРМА",
+                "match_source": "xml_label",
+                "specificity": 1,
+                "parent": "CP",
+                "path_ids": [
+                  "ROOT",
+                  "VOCBL",
+                  "DESCOBJECT",
+                  "C",
+                  "CP",
+                  "CPF"
+                ],
+                "quantity_family": null,
+                "qualifiers": [],
+                "context_action": null,
+                "context_status": "general",
+                "retrieval_eligible": true
+              }
+            ],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "call_id": "002-003",
+          "mechanism_association": "needs_review"
+        },
+        {
+          "category": "component",
+          "subject": "толкатель",
+          "parameter": "движение",
+          "value_text": null,
+          "unit": null,
+          "role": "operation",
+          "context": "unspecified",
+          "relation": "explicit",
+          "sentence_ids": [
+            3
+          ],
+          "evidence": [
+            {
+              "field": "description",
+              "start": 21645,
+              "end": 22118,
+              "text": "При приложении к пьезоэлектрическому приводу 1 электрического переменного напряжения или импульсного электрического напряжения пьезоэлектрический элемент 2 начинает совершать пульсирующие движения, которые через выполненный в виде толкателя удлиненный выступ 17 на пьезоэлектрическом элементе 2, соответственно на расположенной на нем торцевой пластине 5 передаются толкателю 44, в результате чего последний открывает, соответственно закрывает, распределительный клапан 43."
+            }
+          ],
+          "criteria": [
+            "K7",
+            "K8"
+          ],
+          "terminology": {
+            "parameter_terms": [],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "call_id": "002-003",
+          "mechanism_association": "needs_review"
+        },
+        {
+          "category": "component",
+          "subject": "распылитель",
+          "parameter": "состояние",
+          "value_text": null,
+          "unit": null,
+          "role": "operation",
+          "context": "unspecified",
+          "relation": "explicit",
+          "sentence_ids": [
+            5,
+            7
+          ],
+          "evidence": [
+            {
+              "field": "description",
+              "start": 22287,
+              "end": 22525,
+              "text": "Поскольку в сравнении с верхним концом поперечное сечение нижнего конца уменьшено на величину поперечного сечения иглы 29, толкатель 33 под действием давления топлива выталкивается вниз, в результате чего игла 29 закрывает распылитель 30."
+            },
+            {
+              "field": "description",
+              "start": 22756,
+              "end": 22915,
+              "text": "В результате давление топлива, действующее тем самым на нижний конец толкателя 33, приподнимает толкатель 33, а игла 29 таким образом открывает распылитель 30."
+            }
+          ],
+          "criteria": [
+            "K7",
+            "K8"
+          ],
+          "terminology": {
+            "parameter_terms": [],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "call_id": "002-003",
+          "mechanism_association": "needs_review"
+        },
+        {
+          "category": "component",
+          "subject": "толкатель",
+          "parameter": "направление движения",
+          "value_text": null,
+          "unit": null,
+          "role": "operation",
+          "context": "unspecified",
+          "relation": "explicit",
+          "sentence_ids": [
+            5,
+            7
+          ],
+          "evidence": [
+            {
+              "field": "description",
+              "start": 22287,
+              "end": 22525,
+              "text": "Поскольку в сравнении с верхним концом поперечное сечение нижнего конца уменьшено на величину поперечного сечения иглы 29, толкатель 33 под действием давления топлива выталкивается вниз, в результате чего игла 29 закрывает распылитель 30."
+            },
+            {
+              "field": "description",
+              "start": 22756,
+              "end": 22915,
+              "text": "В результате давление топлива, действующее тем самым на нижний конец толкателя 33, приподнимает толкатель 33, а игла 29 таким образом открывает распылитель 30."
+            }
+          ],
+          "criteria": [
+            "K7",
+            "K8"
+          ],
+          "terminology": {
+            "parameter_terms": [],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "call_id": "002-003",
+          "mechanism_association": "needs_review"
+        },
+        {
+          "category": "component",
+          "subject": "распылитель",
+          "parameter": "состояние",
+          "value_text": null,
+          "unit": null,
+          "role": "operation",
+          "context": "unspecified",
+          "relation": "explicit",
+          "sentence_ids": [
+            7
+          ],
+          "evidence": [
+            {
+              "field": "description",
+              "start": 22756,
+              "end": 22915,
+              "text": "В результате давление топлива, действующее тем самым на нижний конец толкателя 33, приподнимает толкатель 33, а игла 29 таким образом открывает распылитель 30."
+            }
+          ],
+          "criteria": [
+            "K7",
+            "K8"
+          ],
+          "terminology": {
+            "parameter_terms": [],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "call_id": "002-003",
+          "mechanism_association": "needs_review"
+        }
+      ],
+      "new_facts": [
+        {
+          "category": "operating_condition",
+          "subject": "толкателю 44",
+          "parameter": "движение",
+          "value_text": null,
+          "unit": null,
+          "sentence_ids": [
+            3
+          ],
+          "role": "unspecified",
+          "context": "unspecified",
+          "relation": "uncertain",
+          "evidence": [
+            {
+              "field": "description",
+              "start": 21645,
+              "end": 22118,
+              "text": "При приложении к пьезоэлектрическому приводу 1 электрического переменного напряжения или импульсного электрического напряжения пьезоэлектрический элемент 2 начинает совершать пульсирующие движения, которые через выполненный в виде толкателя удлиненный выступ 17 на пьезоэлектрическом элементе 2, соответственно на расположенной на нем торцевой пластине 5 передаются толкателю 44, в результате чего последний открывает, соответственно закрывает, распределительный клапан 43."
+            }
+          ],
+          "criteria": [
+            "K5"
+          ],
+          "terminology": {
+            "parameter_terms": [],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "qualitative_value": "пульсирующие движения",
+          "metadata_origin": "unresolved_compact",
+          "role_review_required": true,
+          "call_id": "002-003",
+          "mechanism_association": "needs_review"
+        },
+        {
+          "category": "operating_condition",
+          "subject": "толкателю 44",
+          "parameter": "направление действия",
+          "value_text": "через выполненный в виде толкателя удлиненный выступ 17 на пьезоэлектрическом элементе 2",
+          "unit": null,
+          "sentence_ids": [
+            3
+          ],
+          "role": "unspecified",
+          "context": "unspecified",
+          "relation": "uncertain",
+          "evidence": [
+            {
+              "field": "description",
+              "start": 21645,
+              "end": 22118,
+              "text": "При приложении к пьезоэлектрическому приводу 1 электрического переменного напряжения или импульсного электрического напряжения пьезоэлектрический элемент 2 начинает совершать пульсирующие движения, которые через выполненный в виде толкателя удлиненный выступ 17 на пьезоэлектрическом элементе 2, соответственно на расположенной на нем торцевой пластине 5 передаются толкателю 44, в результате чего последний открывает, соответственно закрывает, распределительный клапан 43."
+            }
+          ],
+          "criteria": [
+            "K5"
+          ],
+          "terminology": {
+            "parameter_terms": [],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "metadata_origin": "unresolved_compact",
+          "role_review_required": true,
+          "call_id": "002-003",
+          "mechanism_association": "needs_review"
+        },
+        {
+          "category": "operating_condition",
+          "subject": "толкателю 33",
+          "parameter": "направление движения",
+          "value_text": null,
+          "unit": null,
+          "sentence_ids": [
+            5
+          ],
+          "role": "unspecified",
+          "context": "unspecified",
+          "relation": "uncertain",
+          "evidence": [
+            {
+              "field": "description",
+              "start": 22287,
+              "end": 22525,
+              "text": "Поскольку в сравнении с верхним концом поперечное сечение нижнего конца уменьшено на величину поперечного сечения иглы 29, толкатель 33 под действием давления топлива выталкивается вниз, в результате чего игла 29 закрывает распылитель 30."
+            }
+          ],
+          "criteria": [
+            "K5"
+          ],
+          "terminology": {
+            "parameter_terms": [],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "qualitative_value": "выталкивается вниз",
+          "metadata_origin": "unresolved_compact",
+          "role_review_required": true,
+          "call_id": "002-003",
+          "mechanism_association": "needs_review"
+        },
+        {
+          "category": "operating_condition",
+          "subject": "игла 29",
+          "parameter": "состояние",
+          "value_text": "закрывает распылитель 30",
+          "unit": null,
+          "sentence_ids": [
+            5
+          ],
+          "role": "unspecified",
+          "context": "unspecified",
+          "relation": "uncertain",
+          "evidence": [
+            {
+              "field": "description",
+              "start": 22287,
+              "end": 22525,
+              "text": "Поскольку в сравнении с верхним концом поперечное сечение нижнего конца уменьшено на величину поперечного сечения иглы 29, толкатель 33 под действием давления топлива выталкивается вниз, в результате чего игла 29 закрывает распылитель 30."
+            }
+          ],
+          "criteria": [
+            "K5"
+          ],
+          "terminology": {
+            "parameter_terms": [],
+            "subject_terms": [],
+            "unit_check": {
+              "status": "not_stated",
+              "family": null,
+              "unit": null
+            },
+            "warnings": [],
+            "version": "thesaurus-integrated-v01",
+            "alias_version": "curated-terminology-v01"
+          },
+          "status": "needs_review",
+          "pipeline": "application-facts-thesaurus-v02",
+          "metadata_origin": "unresolved_compact",
+          "role_review_required": true,
+          "call_id": "002-003",
+          "mechanism_association": "needs_review"
+        }
+      ],
+      "extraction_seconds_old": 232.476,
+      "extraction_seconds_new": 195.712
+    }
+  ]
+}
