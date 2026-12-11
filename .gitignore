@@ -1,14 +1,15 @@
-runtime/
-models/
-data/
-results/
-*.gguf
-*.npy
-*.exe
-*.dll
+# Models, environments and local runtime
+.venv/
+venv/
 __pycache__/
 *.pyc
+*.gguf
+*.safetensors
+*.bin
 *.log
+*.pid
 *.tmp
-
+*.partial
+.env
+checkpoint_local.json
 launch_settings.json
