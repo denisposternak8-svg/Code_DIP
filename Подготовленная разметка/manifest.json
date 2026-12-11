@@ -1,0 +1,32 @@
+[
+  {
+    "file": "physical_effect_rag-main.zip",
+    "bytes": 37808337,
+    "sha256": "9B7857C839AB520B60862BDFA9FE5DFB8FEFBB2E5751A4659821470C73E9F64A"
+  },
+  {
+    "file": "Физические эффекты 2018.docx",
+    "bytes": 146543,
+    "sha256": "4948D4D27B6A39BB1BFD4C6390B6BA291036577C42850C637527220A11CE5E38"
+  },
+  {
+    "file": "Физические эффекты_описание 2019.docx",
+    "bytes": 87126,
+    "sha256": "6AE8D617193C20D3C9794C82252E980978BDFD1E3941D9843D492858E4579075"
+  },
+  {
+    "file": "Ternary-Bonsai-2-9B-PQ2_0.gguf",
+    "bytes": 2416851840,
+    "sha256": "7A89AB48F5038C704480F60781F9B8D4035351F5F6BEB7D11FAD80001FDE23F9"
+  },
+  {
+    "file": "llama-server.exe",
+    "bytes": 9216,
+    "sha256": "8BD5EACAE5A7F95B47EE677E6FC18C6BCF05B6AC053354E32C55C0BDDA8019BE"
+  },
+  {
+    "file": "model.safetensors",
+    "bytes": 470641600,
+    "sha256": "1A55775F53449DAC10A2BCBC312469FAC40B96D53198C407081A831F81C98477"
+  }
+]

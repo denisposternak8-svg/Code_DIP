@@ -1,0 +1,29 @@
+# venv / IDE / cache
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.idea/
+.vscode/
+*.swp
+
+# тяжёлые модели и данные (хостятся отдельно на Я.Диск/Google Drive)
+models/
+data/patentsF01_F02.csv
+data/new_patents.json
+data/datasets/
+keyt5-large/
+
+# сгенерированные результаты анализа
+app/data/bases/
+app/data/config.json
+
+# исключаемые каталоги (по решению пользователя)
+docs/
+research/
+
+# логи / системное
+*.log
+.DS_Store
+Thumbs.db
